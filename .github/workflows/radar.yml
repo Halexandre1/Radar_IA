@@ -2,7 +2,9 @@ name: Radar de IA
 
 on:
   schedule:
-    - cron: "41 10 * * *"   # todo dia às 7h41 (Brasília)
+    # 7h41 (Brasília); os outros horários são reserva caso o GitHub atrase ou pule
+    # a execução. O robô manda só 1 resumo por dia.
+    - cron: "41 10,12,15,19 * * *"
   workflow_dispatch:
   push:
     branches: [main]
