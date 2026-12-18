@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar de IA | HAlexandre</title>
+<meta name="description" content="Catálogo diário de ferramentas e novidades de inteligência artificial, explicado em português simples.">
+<style>
+  :root{
+    --bg:#0a0a0a; --card:#141414; --card2:#1b1b1b; --line:#272727;
+    --txt:#f1f1f1; --sub:#9b9b9b; --acc:#7cf7c4; --acc2:#0f2a20;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--txt);font:15px/1.5 -apple-system,"SF Pro Text","Segoe UI",Roboto,sans-serif;min-height:100vh}
+  a{color:inherit}
+  header{padding:36px 20px 18px;max-width:1100px;margin:0 auto}
+  .marca{font-weight:800;letter-spacing:.2em;font-size:12px;color:var(--sub)}
+  h1{font-size:30px;line-height:1.15;margin:8px 0 6px}
+  h1 span{color:var(--acc)}
+  .sub{color:var(--sub);max-width:640px}
+  .stats{display:flex;gap:18px;flex-wrap:wrap;margin-top:14px;color:var(--sub);font-size:13px}
+  .stats b{color:var(--txt);font-size:15px}
+  nav{position:sticky;top:0;z-index:5;background:rgba(10,10,10,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav .in{max-width:1100px;margin:0 auto;display:flex;gap:4px;padding:0 14px}
+  nav button{background:none;border:0;color:var(--sub);font:inherit;font-weight:600;padding:14px 12px;cursor:pointer;border-bottom:2px solid transparent}
+  nav button.on{color:var(--txt);border-color:var(--acc)}
+  main{max-width:1100px;margin:0 auto;padding:18px 14px 40px}
+  .filtros{display:flex;flex-direction:column;gap:10px;margin-bottom:16px}
+  .busca{width:100%;background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:12px;padding:13px 14px;font:inherit;font-size:16px}
+  .busca:focus{outline:none;border-color:var(--acc)}
+  .chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:none;background:var(--card);border:1px solid var(--line);color:var(--sub);border-radius:999px;padding:7px 12px;font:inherit;font-size:13px;cursor:pointer;white-space:nowrap}
+  .chip.on{background:var(--acc2);border-color:var(--acc);color:var(--acc)}
+  .linha{display:flex;gap:8px;flex-wrap:wrap}
+  select{background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:8px 10px;font:inherit;font-size:13px}
+  .cont{color:var(--sub);font-size:13px;margin:4px 0 10px}
+  .grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px}
+  .card h3{font-size:16px;line-height:1.3}
+  .card h3 a{text-decoration:none}
+  .card h3 a:hover{color:var(--acc)}
+  .card p{color:#cfcfcf;font-size:14px}
+  .meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+  .tag{font-size:12px;color:var(--sub);background:var(--card2);border:1px solid var(--line);border-radius:6px;padding:2px 8px}
+  .tag.novo{color:var(--acc);border-color:#1f5a43}
+  .dia{margin:22px 0 10px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+  .dia h2{font-size:18px}
+  .dia i{color:var(--sub);font-size:14px}
+  .dica{font-size:13px;color:var(--acc);background:var(--acc2);border-radius:8px;padding:8px 10px}
+  .vazio{color:var(--sub);text-align:center;padding:50px 10px}
+  footer{border-top:1px solid var(--line);color:var(--sub);font-size:13px;text-align:center;padding:24px 16px}
+  footer a{color:var(--txt)}
+  @media (min-width:700px){.filtros{flex-direction:row;flex-wrap:wrap;align-items:center}.busca{flex:1 1 320px}.chips{flex-basis:100%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="marca">HALEXANDRE</div>
+  <h1>Radar de <span>IA</span></h1>
+  <p class="sub">As novidades de inteligência artificial do mundo todo, incluindo a China, explicadas em português simples. Atualizado sozinho todo dia de manhã.</p>
+  <div class="stats" id="stats"></div>
+</header>
+
+<nav><div class="in">
+  <button id="tab-cat" class="on" onclick="aba('cat')">📚 Catálogo</button>
+  <button id="tab-nov" onclick="aba('nov')">🗞️ Novidades</button>
+</div></nav>
+
+<main>
+  <section id="cat">
+    <div class="filtros">
+      <input class="busca" id="q" type="search" placeholder="Procure: vídeo, transcrever, planilha, nota fiscal…" oninput="render()">
+      <div class="linha">
+        <select id="preco" onchange="render()"><option value="">Qualquer preço</option></select>
+        <select id="pais" onchange="render()"><option value="">Qualquer país</option></select>
+        <select id="ordem" onchange="render()">
+          <option value="novo">Mais recentes</option>
+          <option value="mencoes">Mais comentadas</option>
+          <option value="nome">A a Z</option>
+        </select>
+      </div>
+      <div class="chips" id="chips"></div>
+    </div>
+    <div class="cont" id="cont"></div>
+    <div class="grade" id="grade"></div>
+  </section>
+
+  <section id="nov" hidden></section>
+</main>
+
+<footer>
+  Feito por HAlexandre · <a href="https://www.linkedin.com/in/herbert-lemos/" target="_blank" rel="noopener">LinkedIn</a><br>
+  Resumos gerados com IA a partir de fontes públicas. Confira sempre o link original.
+</footer>
+
+<script>
+const EMO={"Lançamento grande":"🚀","China":"🇨🇳","Ferramenta prática":"🛠️","Vídeo":"🎬","Áudio e voz":"🎧","Imagem":"🖼️","Programação":"💻","Mercado e negócios":"📈","Texto e assistentes":"💬","Produtividade":"📊"};
+const BAND={"China":"🇨🇳","EUA":"🇺🇸","França":"🇫🇷","Brasil":"🇧🇷","Reino Unido":"🇬🇧","Alemanha":"🇩🇪","Canadá":"🇨🇦","Japão":"🇯🇵","Coreia do Sul":"🇰🇷","Israel":"🇮🇱","Emirados Árabes":"🇦🇪","Índia":"🇮🇳"};
+let CAT=[],NOV=[],catSel="";
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const okUrl=u=>/^https?:\/\//.test(u||"")?u:"#";
+const norm=s=>String(s??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const fmt=d=>{const[a,m,dd]=(d||"").split("-");return dd?`${dd}/${m}/${a}`:""};
+
+function aba(t){
+  for(const x of["cat","nov"]){document.getElementById(x).hidden=x!==t;document.getElementById("tab-"+x).classList.toggle("on",x===t)}
+  scrollTo({top:0});
+}
+
+function opcoes(id,valores){
+  const s=document.getElementById(id);
+  [...new Set(valores.filter(Boolean))].sort().forEach(v=>{const o=document.createElement("option");o.value=v;o.textContent=(BAND[v]?BAND[v]+" ":"")+v;s.appendChild(o)});
+}
+
+function chips(){
+  const cont={};CAT.forEach(c=>{if(c.categoria)cont[c.categoria]=(cont[c.categoria]||0)+1});
+  const el=document.getElementById("chips");
+  const lista=[["","Todas",CAT.length],...Object.entries(cont).sort((a,b)=>b[1]-a[1]).map(([k,v])=>[k,k,v])];
+  el.innerHTML=lista.map(([k,r,n])=>`<button class="chip${k===catSel?" on":""}" data-k="${esc(k)}">${k?(EMO[k]||"✨")+" ":""}${esc(r)} · ${n}</button>`).join("");
+  el.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{catSel=b.dataset.k;chips();render()});
+}
+
+function render(){
+  const q=norm(document.getElementById("q").value).split(/\s+/).filter(Boolean);
+  const preco=document.getElementById("preco").value, pais=document.getElementById("pais").value, ordem=document.getElementById("ordem").value;
+  const hoje=new Date(Date.now()-3*3600e3).toISOString().slice(0,10);
+  let r=CAT.filter(c=>(!catSel||c.categoria===catSel)&&(!preco||c.preco===preco)&&(!pais||c.pais===pais)&&
+    q.every(t=>norm([c.nome,c.o_que_faz,c.categoria,c.empresa,c.pais].join(" ")).includes(t)));
+  r.sort(ordem==="nome"?(a,b)=>a.nome.localeCompare(b.nome):ordem==="mencoes"?(a,b)=>(b.mencoes||0)-(a.mencoes||0):(a,b)=>(b.adicionado_em||"").localeCompare(a.adicionado_em||""));
+  document.getElementById("cont").textContent=`${r.length} de ${CAT.length} ferramentas`;
+  document.getElementById("grade").innerHTML=r.length?r.map(c=>`
+    <article class="card">
+      <h3><a href="${esc(okUrl(c.link))}" target="_blank" rel="noopener">${esc(c.nome)} ↗</a></h3>
+      <p>${esc(c.o_que_faz)}</p>
+      <div class="meta">
+        ${c.adicionado_em===hoje?'<span class="tag novo">Novo hoje</span>':""}
+        ${c.categoria?`<span class="tag">${EMO[c.categoria]||"✨"} ${esc(c.categoria)}</span>`:""}
+        ${c.preco?`<span class="tag">${esc(c.preco)}</span>`:""}
+        ${c.empresa?`<span class="tag">${esc(c.empresa)}</span>`:""}
+        ${c.pais?`<span class="tag">${BAND[c.pais]||"🌐"} ${esc(c.pais)}</span>`:""}
+      </div>
+    </article>`).join(""):`<div class="vazio">Nada encontrado. Tente outra palavra 🙂</div>`;
+}
+
+function novidades(){
+  const el=document.getElementById("nov");
+  if(!NOV.length){el.innerHTML='<div class="vazio">O primeiro resumo chega amanhã de manhã.</div>';return}
+  el.innerHTML=NOV.map(d=>`
+    <div class="dia"><h2>${fmt(d.dia)}</h2>${d.frase?`<i>${esc(d.frase)}</i>`:""}</div>
+    <div class="grade">${(d.destaques||[]).slice().sort((a,b)=>(b.importancia||0)-(a.importancia||0)).map(x=>`
+      <article class="card">
+        <h3><a href="${esc(okUrl(x.link))}" target="_blank" rel="noopener">${EMO[x.categoria]||"✨"} ${esc(x.titulo)} ↗</a></h3>
+        <p>${esc(x.explicacao)}</p>
+        ${x.dica?`<div class="dica">💡 ${esc(x.dica)}</div>`:""}
+        <div class="meta">
+          ${x.empresa?`<span class="tag">${esc(x.empresa)}</span>`:""}
+          ${x.pais?`<span class="tag">${BAND[x.pais]||"🌐"} ${esc(x.pais)}</span>`:""}
+          ${x.importancia?`<span class="tag">${"★".repeat(Math.min(5,x.importancia))}</span>`:""}
+        </div>
+      </article>`).join("")}</div>`).join("");
+}
+
+Promise.all([fetch("catalogo.json",{cache:"no-store"}).then(r=>r.json()).catch(()=>[]),
+             fetch("novidades.json",{cache:"no-store"}).then(r=>r.json()).catch(()=>[])])
+.then(([c,n])=>{
+  CAT=c;NOV=n;
+  const china=CAT.filter(x=>x.pais==="China").length;
+  document.getElementById("stats").innerHTML=`<span><b>${CAT.length}</b> ferramentas</span><span><b>${china}</b> da China 🇨🇳</span>${NOV[0]?`<span>Atualizado em <b>${fmt(NOV[0].dia)}</b></span>`:""}`;
+  opcoes("preco",CAT.map(x=>x.preco));opcoes("pais",CAT.map(x=>x.pais));
+  chips();render();novidades();
+});
+</script>
+</body>
+</html>

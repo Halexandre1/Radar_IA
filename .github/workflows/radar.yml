@@ -1,0 +1,54 @@
+name: Radar de IA
+
+on:
+  schedule:
+    - cron: "41 10 * * *"   # todo dia às 7h41 (Brasília)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["radar.py", "site/index.html", ".github/workflows/radar.yml"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Coletar, resumir e avisar
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python radar.py
+      - name: Guardar catálogo e estado
+        if: always()
+        run: |
+          git config user.name "HAlexandre Radar"
+          git config user.email "actions@users.noreply.github.com"
+          git add estado.json site/*.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Radar de IA: atualização diária" && git pull --rebase && git push)
+      - uses: actions/configure-pages@v5
+        if: always()
+      - uses: actions/upload-pages-artifact@v3
+        if: always()
+        with:
+          path: site
+      - id: deploy
+        if: always()
+        uses: actions/deploy-pages@v4
