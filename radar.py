@@ -47,7 +47,7 @@ FEEDS = [
     ("OpenAI", "https://openai.com/news/rss.xml", "Empresas", False),
     ("Google AI", "https://blog.google/technology/ai/rss/", "Empresas", False),
     ("Google DeepMind", "https://deepmind.google/blog/rss.xml", "Empresas", False),
-    ("Microsoft AI", "https://blogs.microsoft.com/ai/feed/", "Empresas", False),
+    ("Microsoft", "https://blogs.microsoft.com/feed/", "Empresas", True),
     ("Hugging Face Blog", "https://huggingface.co/blog/feed.xml", "Empresas", False),
     ("NVIDIA Blog", "https://blogs.nvidia.com/feed/", "Empresas", True),
     ("Qwen (Alibaba)", "https://qwenlm.github.io/blog/index.xml", "China", False),
@@ -67,7 +67,6 @@ PAGINAS = [
     # (nome, url, prefixo de link que indica um post)
     ("Anthropic", "https://www.anthropic.com/news", "/news/"),
     ("Mistral AI", "https://mistral.ai/news", "/news/"),
-    ("DeepSeek", "https://api-docs.deepseek.com/news/", "/news/"),
 ]
 ORGS_CHINA = ["Qwen", "deepseek-ai", "moonshotai", "zai-org", "MiniMaxAI", "baidu", "tencent",
               "ByteDance-Seed", "XiaomiMiMo", "stepfun-ai", "inclusionAI", "Wan-AI",
