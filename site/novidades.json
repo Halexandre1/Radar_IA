@@ -1,1 +1,102 @@
-[]
+[
+ {
+  "dia": "2026-12-17",
+  "frase": "O dia foi marcado pela IA facilitando a criação de aplicativos móveis reais e por uma onda impressionante de modelos chineses dominando vídeo, simulação e finanças.",
+  "destaques": [
+   {
+    "titulo": "Lovable agora cria aplicativos de celular direto para iPhone e Android",
+    "explicacao": "A plataforma de criar programas conversando com a IA agora gera aplicativos nativos de celular e ajuda a publicá-los nas lojas da Apple e do Google. Ficou muito mais fácil transformar uma ideia em um app funcional de bolso sem saber programar.",
+    "categoria": "Programação",
+    "empresa": "Lovable",
+    "pais": "EUA",
+    "importancia": 5,
+    "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+    "dica": "Você pode usar para criar um aplicativo de celular exclusivo para os clientes do seu escritório consultarem prazos e guias de impostos."
+   },
+   {
+    "titulo": "Claude ganha ditado por voz para preencher textos em qualquer programa",
+    "explicacao": "O Claude agora escuta sua voz e escreve diretamente nos campos de texto de outros programas ou navegadores no seu computador. Isso poupa o trabalho manual de copiar e colar textos gerados pela IA.",
+    "categoria": "Ferramenta prática",
+    "empresa": "Anthropic",
+    "pais": "EUA",
+    "importancia": 5,
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+    "dica": "Excelente para ditar pareceres fiscais ou e-mails longos sem precisar digitar nenhuma palavra."
+   },
+   {
+    "titulo": "FinGPT v3 Flash: nova IA chinesa especializada em finanças",
+    "explicacao": "Foi lançado na China um modelo gigante de IA treinado especificamente para análises de mercado financeiro e cálculos quantitativos. Ele foi desenvolvido para entender a linguagem pesada de balanços e relatórios contábeis.",
+    "categoria": "China",
+    "empresa": "FinGPT",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://pandaily.com/fingpt-v3-flash-preview-financial-foundation-model-quantitative-research",
+    "dica": "Vale a pena acompanhar o lançamento de código aberto para usar na análise profunda de balanços patrimoniais."
+   },
+   {
+    "titulo": "Google Gemini Live 1 traz conversas naturais que ouvem e veem juntas",
+    "explicacao": "O Google anunciou sua nova geração de assistentes por voz capaz de conversar sem pausas travadas, entendendo ao mesmo tempo áudio e imagens de câmeras. A conversa parece muito com uma ligação entre duas pessoas reais.",
+    "categoria": "Lançamento grande",
+    "empresa": "Google",
+    "pais": "EUA",
+    "importancia": 5,
+    "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+   },
+   {
+    "titulo": "Meituan lança Tabbit 2.0, o navegador que cria mini apps com uma frase",
+    "explicacao": "A gigante chinesa Meituan atualizou seu navegador com IA, que agora tem um criador de aplicativos de computador com apenas um comando de texto. Ele também executa tarefas direto no seu sistema operacional.",
+    "categoria": "China",
+    "empresa": "Meituan",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://pandaily.com/meituan-tabbit-2-0-ai-browser-local-task-mode-linux-client",
+    "dica": "Pode ser testado para criar pequenos utilitários rápidos que automatizam rotinas repetitivas de conferência na sua máquina."
+   },
+   {
+    "titulo": "Alibaba lança HappyOyster 1.5, simulador interativo em tempo real",
+    "explicacao": "A Alibaba revelou um modelo de IA que cria cenários em vídeo 3D navegáveis e altera o ambiente por texto em apenas um segundo. É um passo gigante na corrida dos modelos de simulação do mundo real.",
+    "categoria": "China",
+    "empresa": "Alibaba",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://technode.com/2026/12/16/alibaba-upgrades-happyoyster-world-model-with-real-time-text-control/"
+   },
+   {
+    "titulo": "ByteDance apresenta Seed-World para transformar fotos em mundos interativos",
+    "explicacao": "A dona do TikTok mostrou uma tecnologia que transforma uma simples imagem em um cenário navegável com vídeo e som coordenados. Você pode andar pelo espaço usando as teclas do computador.",
+    "categoria": "China",
+    "empresa": "ByteDance",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://technode.com/2026/12/16/bytedance-unveils-seed-world-model-for-interactive-virtual-environments/"
+   },
+   {
+    "titulo": "Google lança Gemini Titanium para proteger sistemas contra invasões",
+    "explicacao": "O Google criou um modelo de IA de ponta focado inteiramente em segurança cibernética e defesa contra hackers. Ele é capaz de encontrar falhas escondidas em softwares antes que criminosos as explorem.",
+    "categoria": "Lançamento grande",
+    "empresa": "Google",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+   },
+   {
+    "titulo": "Tencent atualiza WorkBuddy Code 5.0 com navegação autônoma na web",
+    "explicacao": "O assistente de programação da Tencent ganhou um ambiente seguro fechado e capacidade de usar o navegador para pesquisar erros e testar códigos sozinhos. Ele foca em atingir metas de programação com pouca intervenção humana.",
+    "categoria": "China",
+    "empresa": "Tencent",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://pandaily.com/tencent-workbuddy-code-5-0-security-sandbox-goal-mode-browser-use"
+   },
+   {
+    "titulo": "Mistral lança modelo Le Chonk e disponibiliza GLM-5.4 em sua nuvem",
+    "explicacao": "A francesa Mistral disponibilizou modelos abertos fortes para tarefas com agentes e programação, além de liberar o modelo chinês GLM-5.4 direto em sua plataforma de nuvem. É a Europa e a China se unindo em ferramentas de inteligência.",
+    "categoria": "Lançamento grande",
+    "empresa": "Mistral AI",
+    "pais": "França",
+    "importancia": 4,
+    "link": "https://mistral.ai/news/glm-5-4/"
+   }
+  ]
+ }
+]
