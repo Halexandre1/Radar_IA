@@ -165,8 +165,7 @@ Promise.all([fetch("catalogo.json",{cache:"no-store"}).then(r=>r.json()).catch((
              fetch("novidades.json",{cache:"no-store"}).then(r=>r.json()).catch(()=>[])])
 .then(([c,n])=>{
   CAT=c;NOV=n;
-  const china=CAT.filter(x=>x.pais==="China").length;
-  document.getElementById("stats").innerHTML=`<span><b>${CAT.length}</b> ferramentas</span><span><b>${china}</b> da China 🇨🇳</span>${NOV[0]?`<span>Atualizado em <b>${fmt(NOV[0].dia)}</b></span>`:""}`;
+  document.getElementById("stats").innerHTML=`<span><b>${CAT.length}</b> ferramentas</span>${NOV[0]?`<span>Atualizado em <b>${fmt(NOV[0].dia)}</b></span>`:""}`;
   opcoes("preco",CAT.map(x=>x.preco));opcoes("pais",CAT.map(x=>x.pais));
   chips();render();novidades();
 });
