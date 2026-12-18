@@ -1,5 +1,107 @@
 [
  {
+  "dia": "2026-12-18",
+  "frase": "A IA segue acelerando a rotina prática: hoje o destaque vai para assistentes de voz no bolso, proteção financeira inteligente e modelos mais leves que cabem em qualquer projeto.",
+  "destaques": [
+   {
+    "titulo": "DeepSeek ganha assistente de voz completo com suporte no celular",
+    "explicacao": "O famoso chatbot chinês agora fala com você em quatro vozes diferentes e funciona direto na tela de bloqueio e na Ilha Dinâmica do iPhone. É a inteligência da DeepSeek competindo diretamente com os modos de voz do ChatGPT e Gemini.",
+    "categoria": "China",
+    "empresa": "DeepSeek",
+    "pais": "China",
+    "importancia": 5,
+    "link": "https://pandaily.com/deepseek-voice-assistant-four-voices-ios-dynamic-island-android-capsule",
+    "dica": "Perfeito para tirar dúvidas rápidas sobre tributação ou ditar ideias para seus apps enquanto estiver dirigindo."
+   },
+   {
+    "titulo": "Mistral lança modelos 5 Nano e Flash focados em velocidade extrema",
+    "explicacao": "A empresa europeia revelou versões super leves da sua nova família de IA, feitas para responder instantaneamente e com custo quase zero. Isso viabiliza tarefas em massa sem estourar o orçamento.",
+    "categoria": "Lançamento grande",
+    "empresa": "Mistral AI",
+    "pais": "França",
+    "importancia": 5,
+    "link": "https://mistral.ai/news/mistral-5/",
+    "dica": "Ideal para plugar em automações no seu trabalho que precisam processar centenas de linhas de planilhas sem lentidão."
+   },
+   {
+    "titulo": "Ant Group cria IA para pagamentos que reduz fraudes em quase 38%",
+    "explicacao": "A dona do Alipay apresentou o Antom, um modelo inteligente que cruza transações, tabelas e histórico financeiro em tempo real para barrar golpes antes de serem aprovados. Uma amostra clara de como IA resolve dores financeiras reais.",
+    "categoria": "China",
+    "empresa": "Ant International",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://pandaily.com/ant-international-antom-3-in-1-transformer-7b-payment-foundation-model",
+    "dica": "Excelente case para se inspirar em como cruzar dados contábeis e notas para identificar discrepâncias ou notas inidôneas."
+   },
+   {
+    "titulo": "Claude permite criar botões e widgets personalizados na tela do celular",
+    "explicacao": "Usuários do Claude agora podem colocar atalhos com comandos pré-configurados direto na tela inicial do celular. Com apenas um toque, você dispara pedidos prontos sem precisar digitar prompts do zero.",
+    "categoria": "Ferramenta prática",
+    "empresa": "Anthropic",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://tecnoblog.net/noticias/claude-permite-criar-widgets-personalizados-no-iphone-e-android/",
+    "dica": "Você pode criar um botão rápido na tela inicial como 'Analisar texto de lei' ou 'Revisar e-mail de cliente'."
+   },
+   {
+    "titulo": "Radiq: IA observa seu trabalho repetitivo e gera automações sozinha",
+    "explicacao": "Uma nova ferramenta que analisa as rotinas manuais que você faz no computador e cria fluxos de automação de forma automática. O foco é eliminar o trabalho braçal e de copiar e colar.",
+    "categoria": "Ferramenta prática",
+    "empresa": "Radiq",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://www.producthunt.com/products/radiq",
+    "dica": "Vale testar para automatizar o preenchimento repetitivo de guias e consultas rotineiras em sites fiscais."
+   },
+   {
+    "titulo": "Google apresenta Gemini Titanium para blindar sistemas contra hackers",
+    "explicacao": "O Google revelou um modelo de IA feito exclusivamente para segurança digital, capaz de caçar brechas de segurança em códigos e defender redes antes de ataques. Em dois dias de testes, achou mais de 100 falhas sérias.",
+    "categoria": "Lançamento grande",
+    "empresa": "Google",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://canaltech.com.br/inteligencia-artificial/google-lanca-gemini-titanium-ia-dedicada-a-ciberseguranca-e-defesa-contra-hackers/"
+   },
+   {
+    "titulo": "Adobe adiciona botão para desligar totalmente a IA do Photoshop",
+    "explicacao": "Após reclamações de profissionais que queriam trabalhar sem interferências de geradores automáticos, a Adobe liberou uma opção que desativa 100% os recursos de IA generativa do Photoshop e Lightroom. Mostra que o controle do usuário continua essencial.",
+    "categoria": "Imagem",
+    "empresa": "Adobe",
+    "pais": "EUA",
+    "importancia": 3,
+    "link": "https://tecnoblog.net/noticias/adobe-cria-botao-para-desligar-toda-a-ia-generativa-do-photoshop/"
+   },
+   {
+    "titulo": "Meta libera modo de voz para o Muse no Brasil e fecha parceria com Claro",
+    "explicacao": "A inteligência artificial da Meta começou a conversar por voz em português em tempo real e já está integrada a serviços como o da operadora Claro para agendar técnicos. É a IA virando uma assistente que executa tarefas por você.",
+    "categoria": "Áudio e voz",
+    "empresa": "Meta",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://tecnoblog.net/noticias/meta-libera-modo-de-voz-do-muse-para-brasileiros/"
+   },
+   {
+    "titulo": "Anarlog: notas de reuniões com IA privativa direto no seu computador",
+    "explicacao": "Um bloco de notas de código aberto focado em reuniões que resume conversas sem enviar os dados para servidores na nuvem. Tudo fica guardado no seu computador, garantindo sigilo absoluto.",
+    "categoria": "Ferramenta prática",
+    "empresa": "Fastrepl",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://github.com/fastrepl/anarlog",
+    "dica": "Ótimo para registrar reuniões confidenciais de auditoria contábil sem receio de vazamento de dados fiscais."
+   },
+   {
+    "titulo": "Thinking Machines lança modelo de resposta instantânea para testes",
+    "explicacao": "A startup criada por Mira Murati (ex-OpenAI) liberou o acesso prévio ao seu primeiro modelo focado em tempo real. A promessa é uma IA que interage sem atraso perceptível de voz ou raciocínio.",
+    "categoria": "Lançamento grande",
+    "empresa": "Thinking Machines",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+   }
+  ]
+ },
+ {
   "dia": "2026-12-17",
   "frase": "O dia foi marcado pela IA facilitando a criação de aplicativos móveis reais e por uma onda impressionante de modelos chineses dominando vídeo, simulação e finanças.",
   "destaques": [
