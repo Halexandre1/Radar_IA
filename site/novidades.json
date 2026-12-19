@@ -1,5 +1,108 @@
 [
  {
+  "dia": "2026-12-19",
+  "frase": "O dia foi de olhos e ouvidos bem abertos: a IA agora vê o que você filma, edita suas planilhas pela voz e a China segue acelerando o passo com ferramentas cada vez mais robustas.",
+  "destaques": [
+   {
+    "titulo": "OpenAI lança GPT-Live-1.2: ChatGPT agora vê e conversa ao mesmo tempo",
+    "explicacao": "A OpenAI liberou um recurso que permite ao ChatGPT 'enxergar' o mundo pela câmera do celular e responder em tempo real sem travar. Na prática, você pode mostrar objetos, telas ou papéis enquanto conversa como se fosse em uma chamada de vídeo.",
+    "categoria": "Lançamento grande",
+    "empresa": "OpenAI",
+    "pais": "EUA",
+    "importancia": 5,
+    "link": "https://openai.com/index/introducing-gpt-live-1-2",
+    "dica": "Você pode apontar a câmera do celular para um documento impresso ou formulário fiscal na mesa e tirar dúvidas na hora enquanto conversa por voz."
+   },
+   {
+    "titulo": "Google troca o modelo padrão pelo Gemini Helium em tempo recorde",
+    "explicacao": "Apenas cinco semanas após o modelo anterior, o Google lançou o Gemini Helium, que gasta menos processamento e melhora bastante o raciocínio lógico e a programação. Mostra a velocidade absurda com que os grandes modelos estão sendo atualizados.",
+    "categoria": "Lançamento grande",
+    "empresa": "Google",
+    "pais": "EUA",
+    "importancia": 5,
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "dica": "Vale a pena testar o novo Gemini para tirar dúvidas de regras de negócio ou gerar fórmulas complexas no Excel."
+   },
+   {
+    "titulo": "Claude agora edita planilhas e redige e-mails só por comandos de voz",
+    "explicacao": "A Anthropic atualizou o Claude para permitir que você controle e modifique planilhas e textos usando apenas a sua voz contínua, sem precisar digitar comandos no teclado. Isso aproxima a IA de um verdadeiro copiloto de escritório sem as mãos.",
+    "categoria": "Ferramenta prática",
+    "empresa": "Anthropic",
+    "pais": "EUA",
+    "importancia": 5,
+    "link": "https://canaltech.com.br/inteligencia-artificial/adeus-teclado-claude-agora-edita-planilhas-e-responde-e-mails-so-com-sua-voz/",
+    "dica": "Perfeito para atualizar dados de relatórios e conferir planilhas contábeis falando diretamente o que precisa ser ajustado."
+   },
+   {
+    "titulo": "DeepSeek ganha conversa por voz com 4 tons e pesquisa na internet",
+    "explicacao": "O assistente chinês DeepSeek agora permite conversar por voz com diferentes personalidades e busca informações atualizadas direto da web. É uma evolução rápida para competir de igual para igual com o modo de voz do ChatGPT.",
+    "categoria": "China",
+    "empresa": "DeepSeek",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://technode.com/2026/12/18/deepseek-rolls-out-voice-chat-with-four-voices-and-web-search/",
+    "dica": "Ótima alternativa gratuita para bater papo, tirar dúvidas de lógica ou pesquisar temas na internet sem custo."
+   },
+   {
+    "titulo": "MiniMax cria teste rigoroso para IAs em tarefas contábeis e financeiras",
+    "explicacao": "A startup chinesa MiniMax avaliou assistentes de IA em 28 rotinas financeiras reais e checagens rigorosas, e nenhum modelo conseguiu nota acima de 40%. Isso prova que atividades fiscais e contábeis ainda exigem validação e olho humano atento.",
+    "categoria": "China",
+    "empresa": "MiniMax",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://pandaily.com/minimax-finance-last-exam-benchmark-ai-agents-financial-workflows",
+    "dica": "Serve de alerta saudável para sempre criar travas manuais de revisão nos apps fiscais que você desenvolver com IA."
+   },
+   {
+    "titulo": "Tencent integra o gigante Qwen4-Max ao seu agente de escritório",
+    "explicacao": "A Tencent turbinou seu assistente de trabalho WorkBuddy com o novo modelo de 2,4 trilhões de parâmetros da Alibaba, capaz de ler textos gigantescos e fotos. As gigantes chinesas estão unindo forças para criar ferramentas corporativas ultra-poderosas.",
+    "categoria": "China",
+    "empresa": "Tencent",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://pandaily.com/tencent-workbuddy-integrates-alibaba-qwen4-max-model"
+   },
+   {
+    "titulo": "Perplexity lança ferramenta que troca de modelo de IA ao programar",
+    "explicacao": "O Perplexity lançou um agente de programação inteligente que escolhe e alterna sozinho qual IA usar dependendo da dificuldade de cada pedaço do código.",
+    "categoria": "Programação",
+    "empresa": "Perplexity",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://www.producthunt.com/products/perplexity-ai",
+    "dica": "Excelente para quando você estiver criando scripts ou pequenas aplicações e quiser que a IA encontre o melhor caminho técnico sem você se preocupar com os bastidores."
+   },
+   {
+    "titulo": "ChatGPT chega ao Apple Watch e expande controle por voz no Windows",
+    "explicacao": "A OpenAI levou o ChatGPT direto para o relógio da Apple e também disponibilizou o modo de controle por voz Skydive para usuários no Windows. A IA está ficando acessível em qualquer tela ou aparelho do seu dia a dia.",
+    "categoria": "Ferramenta prática",
+    "empresa": "OpenAI",
+    "pais": "EUA",
+    "importancia": 3,
+    "link": "https://tecnoblog.net/noticias/chatgpt-chega-ao-apple-watch-para-disputar-com-a-siri/",
+    "dica": "Bom para consultar cálculos rápidos ou pedir lembretes de pendências fiscais direto do seu computador com Windows ou pelo pulso."
+   },
+   {
+    "titulo": "HeyGen lança cofre de identidade para impedir deepfakes sem permissão",
+    "explicacao": "A plataforma HeyGen criou uma ferramenta que permite registrar e proteger sua imagem e voz para garantir que ninguém gere avatares ou vídeos falsos seus usando inteligência artificial.",
+    "categoria": "Ferramenta prática",
+    "empresa": "HeyGen",
+    "pais": "EUA",
+    "importancia": 3,
+    "link": "https://www.producthunt.com/products/heygen"
+   },
+   {
+    "titulo": "Meta apresenta Muse com mais de 200 vozes realistas para IA",
+    "explicacao": "A Meta revelou o Muse Realtime Voice, um modelo capaz de conversar por voz em tempo real oferecendo um catálogo com mais de duas centenas de timbres diferentes.",
+    "categoria": "Áudio e voz",
+    "empresa": "Meta",
+    "pais": "EUA",
+    "importancia": 3,
+    "link": "https://www.producthunt.com/products/meta-ai"
+   }
+  ]
+ },
+ {
   "dia": "2026-12-18",
   "frase": "A IA segue acelerando a rotina prática: hoje o destaque vai para assistentes de voz no bolso, proteção financeira inteligente e modelos mais leves que cabem em qualquer projeto.",
   "destaques": [
