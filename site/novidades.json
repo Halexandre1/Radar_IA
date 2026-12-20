@@ -1,5 +1,97 @@
 [
  {
+  "dia": "2026-12-20",
+  "frase": "Entre a IA resolvendo contas quase impossíveis e novos clones de voz gratuitos para seu computador, o dia mostra que a tecnologia está ficando mais inteligente e muito mais acessível.",
+  "destaques": [
+   {
+    "titulo": "OpenAI afirma ter resolvido enigma matemático histórico",
+    "explicacao": "A criadora do ChatGPT publicou estudos provando soluções para problemas matemáticos complexos de nível mundial. Isso mostra que as IAs estão deixando de apenas resumir textos para resolver desafios lógicos que humanos levaram décadas tentando desvendar.",
+    "categoria": "Lançamento grande",
+    "empresa": "OpenAI",
+    "pais": "EUA",
+    "importancia": 5,
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "dica": "O avanço em raciocínio matemático rápido deve deixar os modelos ainda melhores em conferências de regras de cálculos fiscais e conciliações financeiras."
+   },
+   {
+    "titulo": "VoiceStudio: clone vozes e crie áudios grátis no seu computador",
+    "explicacao": "Um programa gratuito e de código aberto que serve de alternativa ao famoso ElevenLabs. Ele permite clonar vozes, dublar vídeos e gerar audiolivros em mais de 600 idiomas sem pagar mensalidade e sem enviar seus áudios para a nuvem.",
+    "categoria": "Áudio e voz",
+    "empresa": "debpalash",
+    "pais": "Não informado",
+    "importancia": 4,
+    "link": "https://github.com/debpalash/VoiceStudio",
+    "dica": "Excelente para narrar tutoriais em vídeo de rotinas fiscais ou sistemas contábeis para sua equipe ou clientes."
+   },
+   {
+    "titulo": "EngineAI libera modelo e dados para robôs humanoides",
+    "explicacao": "A startup chinesa EngineAI liberou pesos de simulação e quase 1 milhão de quadros de treinamento para seu robô humanoide Awaken-HI. A China segue acelerando o ritmo de abertura de tecnologias para criar robôs que realizam tarefas físicas.",
+    "categoria": "China",
+    "empresa": "EngineAI",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://pandaily.com/engineai-releases-awaken-hi-simulation-weights-teleoperation-dataset"
+   },
+   {
+    "titulo": "ChatGPT: aprenda a desligar a troca automática de modelos",
+    "explicacao": "O ChatGPT começou a acionar sozinho modelos mais avançados e caros de raciocínio dependendo da pergunta, o que pode queimar sua cota de mensagens rapidamente. O tutorial ensina a travar a escolha manual para não ficar sem créditos.",
+    "categoria": "Ferramenta prática",
+    "empresa": "OpenAI",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://canaltech.com.br/inteligencia-artificial/chatgpt-como-desativar-troca-automatica-de-modelos-monitorar-limite-uso/",
+    "dica": "Desative essa opção se você usa o ChatGPT para tirar dúvidas simples ao longo do dia, reservando o raciocínio profundo só para análises tributárias pesadas."
+   },
+   {
+    "titulo": "Tarry: assistente de IA inteligente que roda 100% no seu PC",
+    "explicacao": "Um assistente pessoal que executa os modelos de inteligência artificial localmente na sua máquina, garantindo privacidade completa para suas informações.",
+    "categoria": "Ferramenta prática",
+    "empresa": "Tarry",
+    "pais": "EUA",
+    "importancia": 3,
+    "link": "https://www.producthunt.com/products/tarry",
+    "dica": "Ótimo para quem quer experimentar assistentes de tarefas sem se preocupar em expor dados contábeis sigilosos na internet."
+   },
+   {
+    "titulo": "Anthropic sofre duras críticas por restringir pesquisas de IA",
+    "explicacao": "A empresa responsável pelo assistente Claude anunciou travas mais rígidas em suas pesquisas sob o argumento de segurança. Cientistas e concorrentes acusam a empresa de usar a desculpa de proteção para travar o avanço livre da comunidade científica.",
+    "categoria": "Mercado e negócios",
+    "empresa": "Anthropic",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+   },
+   {
+    "titulo": "Nvidia apresenta novos modelos de peso intermediário",
+    "explicacao": "A gigante dos chips colocou no mercado novas versões da família Nemotron, focadas em geração de texto e tomada de decisões lógicas para empresas rodarem em servidores próprios.",
+    "categoria": "Lançamento grande",
+    "empresa": "Nvidia",
+    "pais": "EUA",
+    "importancia": 3,
+    "link": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+   },
+   {
+    "titulo": "jcode: ferramenta veloz para programar com múltiplos agentes",
+    "explicacao": "Um assistente de programação ultrarrápido feito em Rust que coordena vários robôs virtuais ao mesmo tempo para escrever, testar e corrigir trechos de código.",
+    "categoria": "Programação",
+    "empresa": "1jehuang",
+    "pais": "Não informado",
+    "importancia": 3,
+    "link": "https://github.com/1jehuang/jcode",
+    "dica": "Pode acelerar a construção daquele script em Python que você usa para automatizar relatórios de planilhas."
+   },
+   {
+    "titulo": "IA no controle de tráfego aéreo dos EUA gera frustração",
+    "explicacao": "Um funcionário da aviação civil americana denunciou que um sistema novo de IA foi implementado às pressas, confundindo controladores em vez de ajudar. O caso serve de alerta sobre como aplicar automações sem treinar bem as pessoas antes.",
+    "categoria": "Mercado e negócios",
+    "empresa": "FAA",
+    "pais": "EUA",
+    "importancia": 3,
+    "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+   }
+  ]
+ },
+ {
   "dia": "2026-12-19",
   "frase": "O dia foi de olhos e ouvidos bem abertos: a IA agora vê o que você filma, edita suas planilhas pela voz e a China segue acelerando o passo com ferramentas cada vez mais robustas.",
   "destaques": [
