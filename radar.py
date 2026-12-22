@@ -333,8 +333,7 @@ def perguntar_gemini(itens):
 # (Intelligence Index). A API dela é gratuita (100 consultas por dia; usamos 1 a 5 por dia)
 # e pede que a fonte seja citada, por isso o link aparece no site e no Telegram.
 
-AA_URLS = ["https://artificialanalysis.ai/api/v2/language/models",
-           "https://artificialanalysis.ai/api/v2/data/llms/models"]
+AA_URLS = ["https://artificialanalysis.ai/api/v2/language/models"]
 EMPRESAS_CHINA = re.compile(r"deepseek|alibaba|qwen|moonshot|kimi|zhipu|z\.ai|glm|minimax|bytedance|"
                             r"doubao|tencent|hunyuan|baidu|ernie|xiaomi|mimo|stepfun|iflytek|sensetime|"
                             r"01\.ai|baichuan|meituan|longcat|inclusion|ant group", re.I)
@@ -362,14 +361,16 @@ def numero(v):
 
 def baixar_aa():
     erros = []
+    # sem o "disfarce" de navegador da sessão principal: é uma API, não um site
+    cab = {"x-api-key": AA_KEY, "Accept": "application/json", "User-Agent": "HAlexandre-Radar/1.0"}
     for url in AA_URLS:
         modelos, pagina = [], 1
         try:
             while pagina <= 6:
-                r = S.get(url, headers={"x-api-key": AA_KEY}, params={"page": pagina}, timeout=60)
-                if r.status_code in (401, 403):
-                    raise RuntimeError(f"chave recusada ({r.status_code})")
-                r.raise_for_status()
+                r = requests.get(url, headers=cab, params={"page": pagina}, timeout=60)
+                if r.status_code >= 400:
+                    motivo = limpar(r.text, 200).replace(AA_KEY, "***") if AA_KEY else limpar(r.text, 200)
+                    raise RuntimeError(f"recusado ({r.status_code}): {motivo}")
                 corpo = r.json()
                 modelos += corpo.get("data") or []
                 if not (corpo.get("pagination") or {}).get("has_more"):
