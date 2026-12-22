@@ -333,7 +333,8 @@ def perguntar_gemini(itens):
 # (Intelligence Index). A API dela é gratuita (100 consultas por dia; usamos 1 a 5 por dia)
 # e pede que a fonte seja citada, por isso o link aparece no site e no Telegram.
 
-AA_URLS = ["https://artificialanalysis.ai/api/v2/language/models"]
+AA_URLS = ["https://artificialanalysis.ai/api/v2/language/models/free",   # plano gratuito
+           "https://artificialanalysis.ai/api/v2/language/models"]
 EMPRESAS_CHINA = re.compile(r"deepseek|alibaba|qwen|moonshot|kimi|zhipu|z\.ai|glm|minimax|bytedance|"
                             r"doubao|tencent|hunyuan|baidu|ernie|xiaomi|mimo|stepfun|iflytek|sensetime|"
                             r"01\.ai|baichuan|meituan|longcat|inclusion|ant group", re.I)
@@ -384,6 +385,14 @@ def baixar_aa():
     raise RuntimeError(" | ".join(erros))
 
 
+def preco_medio(p):
+    """Preço por 1 milhão de tokens, misturando 3 de entrada para 1 de saída (como a AA faz)."""
+    if numero(p.get("price_1m_blended_3_to_1")) is not None:
+        return numero(p["price_1m_blended_3_to_1"])
+    ent, sai = numero(p.get("price_1m_input_tokens")), numero(p.get("price_1m_output_tokens"))
+    return round((3 * ent + sai) / 4, 2) if ent is not None and sai is not None else None
+
+
 def nome_base(nome):
     base = ESFORCO.sub("", nome or "")
     return re.sub(r"\s{2,}", " ", base).strip(" ,") or (nome or "").strip()
@@ -405,7 +414,9 @@ def montar_ranking(modelos):
             com_nivel.add(nome_base(bruto).lower())
     melhores = {}
     for m in modelos:
-        nota = numero((m.get("evaluations") or {}).get("artificial_analysis_intelligence_index"))
+        ev = m.get("evaluations") or m.get("indices") or m.get("headline_indices") or {}
+        nota = numero(ev.get("artificial_analysis_intelligence_index") or ev.get("intelligence_index")
+                      or m.get("artificial_analysis_intelligence_index") or m.get("intelligence_index"))
         if nota is None:
             continue
         criador = m.get("model_creator") or {}
@@ -418,8 +429,9 @@ def montar_ranking(modelos):
             "pais": pais_de(criador),
             "nota": round(nota, 1),
             "aberto": bool((m.get("licensing") or {}).get("is_open_weights")),
-            "preco": numero(preco.get("price_1m_blended_3_to_1")),
+            "preco": preco_medio(preco),
             "velocidade": numero(perf.get("median_output_tokens_per_second")
+                                 or (m.get("performance_v3") or {}).get("mean_output_tokens_per_second")
                                  or m.get("median_output_tokens_per_second")),
             "lancamento": (m.get("release_date") or "")[:10],
         }
@@ -463,7 +475,8 @@ def atualizar_ranking(hoje):
     modelos, versao = baixar_aa()
     lista = montar_ranking(modelos)
     if len(lista) < 5:
-        raise RuntimeError(f"só {len(lista)} modelos com nota")
+        exemplo = sorted((modelos[0] or {}).keys()) if modelos else []
+        raise RuntimeError(f"só {len(lista)} de {len(modelos)} modelos com nota; campos: {exemplo}")
     top_antes = atual.get("geral") or []
     novo = {
         "atualizado": hoje,
