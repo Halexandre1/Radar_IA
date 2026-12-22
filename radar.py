@@ -3,6 +3,7 @@ HAlexandre - Radar de IA
 Todo dia: junta as novidades de IA de várias fontes (empresas, China, ferramentas,
 notícias), pede ao Gemini um resumo fácil em português, manda no Telegram e
 atualiza o catálogo da página (site/catalogo.json e site/novidades.json).
+Também guarda o ranking das IAs da Artificial Analysis (site/ranking.json), uma vez por dia.
 """
 import datetime as dt
 import email.utils
@@ -22,10 +23,13 @@ TOKEN = os.environ.get("TELEGRAM_TOKEN", "").strip()
 CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
 SITE_URL = os.environ.get("SITE_URL", "https://halexandre1.github.io/Radar_IA/")
 FORCAR_ENVIO = os.environ.get("FORCAR_ENVIO", "") == "1"
+AA_KEY = os.environ.get("AA_API_KEY", "").strip()
 
 ARQ_ESTADO = "estado.json"
 ARQ_CATALOGO = "site/catalogo.json"
 ARQ_NOVIDADES = "site/novidades.json"
+ARQ_RANKING = "site/ranking.json"
+AA_LINK = "https://artificialanalysis.ai/leaderboards/models"
 JANELA_HORAS = 48
 MAX_ITENS_GEMINI = 160
 
@@ -323,6 +327,183 @@ def perguntar_gemini(itens):
                 break
     raise RuntimeError("Gemini falhou: " + " | ".join(erros))
 
+# ------------------------------------------------------------------ Ranking (Artificial Analysis)
+#
+# A Artificial Analysis aplica as mesmas provas difíceis em todas as IAs e dá uma nota
+# (Intelligence Index). A API dela é gratuita (100 consultas por dia; usamos 1 a 5 por dia)
+# e pede que a fonte seja citada, por isso o link aparece no site e no Telegram.
+
+AA_URLS = ["https://artificialanalysis.ai/api/v2/language/models",
+           "https://artificialanalysis.ai/api/v2/data/llms/models"]
+EMPRESAS_CHINA = re.compile(r"deepseek|alibaba|qwen|moonshot|kimi|zhipu|z\.ai|glm|minimax|bytedance|"
+                            r"doubao|tencent|hunyuan|baidu|ernie|xiaomi|mimo|stepfun|iflytek|sensetime|"
+                            r"01\.ai|baichuan|meituan|longcat|inclusion|ant group", re.I)
+PAISES = {"US": "EUA", "USA": "EUA", "UNITED STATES": "EUA", "CN": "China", "CHINA": "China",
+          "FR": "França", "FRANCE": "França", "GB": "Reino Unido", "UK": "Reino Unido",
+          "UNITED KINGDOM": "Reino Unido", "CA": "Canadá", "CANADA": "Canadá", "KR": "Coreia do Sul",
+          "SOUTH KOREA": "Coreia do Sul", "JP": "Japão", "JAPAN": "Japão", "IL": "Israel",
+          "ISRAEL": "Israel", "AE": "Emirados Árabes", "UAE": "Emirados Árabes", "IN": "Índia",
+          "INDIA": "Índia", "DE": "Alemanha", "GERMANY": "Alemanha", "BR": "Brasil", "BRAZIL": "Brasil"}
+# palavras de "nível de esforço" que a AA põe no nome; o mesmo modelo aparece várias vezes
+ESFORCO = re.compile(r"\s*(\([^)]*\)|,?\s*default fallback|(?<![\w-])(xhigh|x-high|high|medium|low|minimal|"
+                     r"non-reasoning|reasoning|thinking|adaptive)(?![\w-]))", re.I)
+# "Max" pode ser nível de esforço ("Opus 5.6 Max") ou parte do nome ("Qwen3 Max"):
+# só é tirado quando vem com "Default Fallback" ou o mesmo modelo aparece com outro nível marcado
+MAX_FIM = re.compile(r"[\s,]+max$", re.I)
+
+
+def numero(v):
+    try:
+        v = float(v)
+        return v if v == v else None
+    except (TypeError, ValueError):
+        return None
+
+
+def baixar_aa():
+    erros = []
+    for url in AA_URLS:
+        modelos, pagina = [], 1
+        try:
+            while pagina <= 6:
+                r = S.get(url, headers={"x-api-key": AA_KEY}, params={"page": pagina}, timeout=60)
+                if r.status_code in (401, 403):
+                    raise RuntimeError(f"chave recusada ({r.status_code})")
+                r.raise_for_status()
+                corpo = r.json()
+                modelos += corpo.get("data") or []
+                if not (corpo.get("pagination") or {}).get("has_more"):
+                    break
+                pagina += 1
+            if modelos:
+                return modelos, corpo.get("intelligence_index_version") or ""
+            erros.append(f"{url}: lista vazia")
+        except Exception as e:  # noqa: BLE001
+            erros.append(f"{url.rsplit('/v2/', 1)[-1]}: {str(e)[:120]}")
+    raise RuntimeError(" | ".join(erros))
+
+
+def nome_base(nome):
+    base = ESFORCO.sub("", nome or "")
+    return re.sub(r"\s{2,}", " ", base).strip(" ,") or (nome or "").strip()
+
+
+def pais_de(criador):
+    bruto = str(criador.get("country") or "").strip()
+    pais = PAISES.get(bruto.upper(), bruto)
+    if not pais and EMPRESAS_CHINA.search(str(criador.get("name") or "")):
+        pais = "China"
+    return pais
+
+
+def montar_ranking(modelos):
+    com_nivel = set()   # nomes que aparecem com um nível de esforço marcado, ex. "(High)"
+    for m in modelos:
+        bruto = (m.get("name") or "").strip()
+        if nome_base(bruto) != bruto:
+            com_nivel.add(nome_base(bruto).lower())
+    melhores = {}
+    for m in modelos:
+        nota = numero((m.get("evaluations") or {}).get("artificial_analysis_intelligence_index"))
+        if nota is None:
+            continue
+        criador = m.get("model_creator") or {}
+        perf = m.get("performance") or {}
+        preco = (m.get("pricing") or {})
+        reg = {
+            "nome": nome_base(m.get("name")),
+            "versao": (m.get("name") or "").strip(),
+            "empresa": (criador.get("name") or "").strip(),
+            "pais": pais_de(criador),
+            "nota": round(nota, 1),
+            "aberto": bool((m.get("licensing") or {}).get("is_open_weights")),
+            "preco": numero(preco.get("price_1m_blended_3_to_1")),
+            "velocidade": numero(perf.get("median_output_tokens_per_second")
+                                 or m.get("median_output_tokens_per_second")),
+            "lancamento": (m.get("release_date") or "")[:10],
+        }
+        curto = MAX_FIM.sub("", reg["nome"])
+        if curto != reg["nome"] and ("default fallback" in reg["versao"].lower() or curto.lower() in com_nivel):
+            reg["nome"] = curto
+        chave = (reg["empresa"].lower(), reg["nome"].lower())
+        if chave not in melhores or reg["nota"] > melhores[chave]["nota"]:
+            melhores[chave] = reg
+    lista = sorted(melhores.values(), key=lambda x: (-x["nota"], x["preco"] or 1e9))
+    for i, reg in enumerate(lista, 1):
+        reg["pos"] = i
+    return lista
+
+
+def comparar_ranking(antes, depois):
+    """Frases simples com o que mudou no topo desde a última vez."""
+    if not antes:
+        return []
+    velho = {x["nome"]: x["pos"] for x in antes}
+    mud = []
+    if depois and antes[0]["nome"] != depois[0]["nome"]:
+        mud.append(f"Novo 1º lugar: {depois[0]['nome']} ({depois[0]['empresa']}), no lugar de {antes[0]['nome']}")
+    for x in depois[:10]:
+        if x["pos"] == 1 and mud:
+            continue
+        if x["nome"] not in velho:
+            mud.append(f"{x['nome']} estreou em {x['pos']}º lugar")
+        elif velho[x["nome"]] > 10:
+            mud.append(f"{x['nome']} subiu para o top 10 ({x['pos']}º)")
+    return mud[:5]
+
+
+def atualizar_ranking(hoje):
+    """Uma vez por dia. Devolve o ranking novo (ou None se não deu/já estava em dia)."""
+    atual = ler_json(ARQ_RANKING, {})
+    if not AA_KEY:
+        return None
+    if atual.get("atualizado") == hoje:
+        return atual
+    modelos, versao = baixar_aa()
+    lista = montar_ranking(modelos)
+    if len(lista) < 5:
+        raise RuntimeError(f"só {len(lista)} modelos com nota")
+    top_antes = atual.get("geral") or []
+    novo = {
+        "atualizado": hoje,
+        "fonte": "Artificial Analysis",
+        "link": AA_LINK,
+        "versao_indice": versao,
+        "total_modelos": len(lista),
+        "geral": lista[:20],
+        "abertos": [x for x in lista if x["aberto"]][:5],
+        "china": [x for x in lista if x["pais"] == "China"][:5],
+        "mudancas": comparar_ranking(top_antes, lista),
+        "primeira_vez": not top_antes,
+        "enviado_em": atual.get("enviado_em", ""),
+    }
+    gravar_json(ARQ_RANKING, novo)
+    return novo
+
+
+def bloco_ranking(rk, hoje_data):
+    """Vai no resumo do Telegram às segundas, na 1ª vez e quando o topo muda."""
+    if not rk or not rk.get("geral"):
+        return None
+    if not (rk.get("mudancas") or rk.get("primeira_vez") or hoje_data.weekday() == 0):
+        return None
+    e = html.escape
+    linhas = ["🏅 <b>Ranking das IAs</b> <i>(nota das provas da Artificial Analysis)</i>"]
+    medalhas = ["🥇", "🥈", "🥉", "4.", "5."]
+    for x, md in zip(rk["geral"][:5], medalhas):
+        linhas.append(f"{md} {e(x['nome'])} · {e(x['empresa'])} · <b>{x['nota']:g}</b>")
+    if rk.get("abertos"):
+        a = rk["abertos"][0]
+        linhas.append(f"🔓 Melhor aberta (dá para baixar e usar de graça): {e(a['nome'])} ({a['nota']:g})")
+    if rk.get("china"):
+        c = rk["china"][0]
+        linhas.append(f"🇨🇳 Melhor da China: {e(c['nome'])} ({c['nota']:g})")
+    for m in rk.get("mudancas") or []:
+        linhas.append(f"🆕 {e(m)}")
+    linhas.append(f'<a href="{SITE_URL}#ranking">Ranking completo</a> · fonte: '
+                  f'<a href="{AA_LINK}">Artificial Analysis</a>')
+    return "\n".join(linhas)
+
 # ------------------------------------------------------------------ Telegram
 
 EMOJI = {"Lançamento grande": "🚀", "China": "🇨🇳", "Ferramenta prática": "🛠️", "Vídeo": "🎬",
@@ -348,7 +529,7 @@ def enviar(texto):
     return False
 
 
-def montar_resumo(dados, hoje_txt, novos_catalogo):
+def montar_resumo(dados, hoje_txt, novos_catalogo, ranking_txt=None):
     e = html.escape
     blocos = [f"🤖 <b>Radar de IA</b> · {hoje_txt}"]
     if dados.get("frase"):
@@ -368,6 +549,8 @@ def montar_resumo(dados, hoje_txt, novos_catalogo):
         if d.get("link"):
             linha += f'\n<a href="{e(d["link"], quote=True)}">Ver mais</a>'
         blocos.append(linha)
+    if ranking_txt:
+        blocos.append(ranking_txt)
     rodape = f'📚 <a href="{SITE_URL}">Catálogo de IAs</a>'
     if novos_catalogo:
         rodape += f" · +{novos_catalogo} ferramentas novas hoje"
@@ -440,11 +623,23 @@ def main():
     agora_br = agora() - dt.timedelta(hours=3)
     hoje = agora_br.date().isoformat()
 
+    # o ranking é atualizado mesmo que o resumo já tenha saído (útil ao rodar na mão)
+    ranking = None
+    try:
+        ranking = atualizar_ranking(hoje)
+        est.setdefault("status", {})["_ranking"] = (
+            f"{hoje}: ok, {ranking['total_modelos']} modelos" if ranking else "sem AA_API_KEY")
+    except Exception as e:  # noqa: BLE001
+        est.setdefault("status", {})["_ranking"] = f"{hoje}: erro: {str(e)[:200]}"
+        print("Ranking:", e)
+
     if est.get("ultimo_resumo") == hoje and not FORCAR_ENVIO:
+        gravar_json(ARQ_ESTADO, est)
         print("Resumo de hoje já foi enviado; nada a fazer.")
         return
 
     novos, status = coletar(est)
+    status["_ranking"] = est.get("status", {}).get("_ranking", "")
     est["status"] = status
     print(json.dumps(status, ensure_ascii=False, indent=1))
     print(len(novos), "itens novos")
@@ -463,9 +658,15 @@ def main():
 
     adicionadas = atualizar_catalogo(dados.get("catalogo", []), hoje)
     atualizar_novidades(dados, hoje)
-    for msg in montar_resumo(dados, agora_br.strftime("%d/%m/%Y"), adicionadas):
+    ranking_txt = None
+    if ranking and ranking.get("enviado_em") != hoje:
+        ranking_txt = bloco_ranking(ranking, agora_br.date())
+    for msg in montar_resumo(dados, agora_br.strftime("%d/%m/%Y"), adicionadas, ranking_txt):
         enviar(msg)
         time.sleep(1)
+    if ranking_txt:
+        ranking.update({"enviado_em": hoje, "mudancas": [], "primeira_vez": False})
+        gravar_json(ARQ_RANKING, ranking)
 
     for it in novos[:MAX_ITENS_GEMINI]:
         est["vistos"][it["chave"]] = hoje
