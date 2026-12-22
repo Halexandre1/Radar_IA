@@ -497,7 +497,7 @@
   "Hugging Face em alta": "ok (40)",
   "Hugging Face China": "ok (1)",
   "GitHub em alta": "ok (15)",
-  "_ranking": "sem AA_API_KEY",
+  "_ranking": "2026-12-22: erro: language/models: chave recusada (403) | data/llms/models: 410 Client Error: Gone for url: https://artificialanalysis.ai/api/v2/data/llms/models?page=1",
   "_resumo": "2026-12-22: 74 itens, 10 destaques, +17 no catálogo, modelo gemini-3.6-flash"
  }
 }
