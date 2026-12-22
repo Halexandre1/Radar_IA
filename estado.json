@@ -497,7 +497,7 @@
   "Hugging Face em alta": "ok (40)",
   "Hugging Face China": "ok (1)",
   "GitHub em alta": "ok (15)",
-  "_ranking": "2026-12-22: erro: language/models: recusado (403): {\"error\":\"Language models list requires a Pro subscription\"}",
+  "_ranking": "2026-12-22: ok, 47 modelos",
   "_resumo": "2026-12-22: 74 itens, 10 destaques, +17 no catálogo, modelo gemini-3.6-flash"
  }
 }
