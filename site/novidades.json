@@ -1,5 +1,109 @@
 [
  {
+  "dia": "2026-12-22",
+  "frase": "Hoje o destaque é o avanço das IAs conversando entre si, novos modelos chineses ultrarrápidos e ferramentas incríveis para criar e monitorar seus apps direto do celular!",
+  "destaques": [
+   {
+    "titulo": "Claude 5.6 reforça raciocínio visual e criação de código em 3D",
+    "explicacao": "A Anthropic lançou novas versões do modelo Claude (Opus e Sonnet 5.6) que entendem imagens muito melhor e ajudam a programar sem cobrar a mais por isso.",
+    "categoria": "Lançamento grande",
+    "empresa": "Anthropic",
+    "pais": "EUA",
+    "importancia": 5,
+    "link": "https://tecnoblog.net/noticias/anthropic-turbina-claude-com-modelos-que-entendem-melhor-imagens/",
+    "dica": "Excelente para você enviar prints de telas de sistemas contábeis ou layouts e pedir para o Claude desenhar a interface do seu app."
+   },
+   {
+    "titulo": "Moonshot lança Kimi K3.2 Flash, modelo chinês ultrarrápido",
+    "explicacao": "A startup chinesa Moonshot lançou um modelo de IA focado em velocidade para tarefas diárias, otimizado para rodar em chips fabricados na China.",
+    "categoria": "China",
+    "empresa": "Moonshot AI",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips/",
+    "dica": "Vale a pena acompanhar essa IA pois ela promete processar grandes volumes de texto gastando pouquíssima memória."
+   },
+   {
+    "titulo": "Google Antigravity ganha app móvel para controlar robôs dev",
+    "explicacao": "O Google lançou um aplicativo para celular que permite acompanhar e dar ordens para robôs programadores (agentes) de onde você estiver.",
+    "categoria": "Programação",
+    "empresa": "Google",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://canaltech.com.br/inteligencia-artificial/google-lanca-app-de-rival-do-claude-code-para-celulares/",
+    "dica": "Ótimo para você conferir pelo celular o andamento da criação do código do seu projeto enquanto está fora do escritório."
+   },
+   {
+    "titulo": "Meta lança Muse Network para agentes de IA interagirem entre si",
+    "explicacao": "A Meta criou uma tecnologia que permite que o seu assistente de IA converse com o assistente dos seus amigos ou colegas para agendar compromissos e alinhar tarefas.",
+    "categoria": "Lançamento grande",
+    "empresa": "Meta",
+    "pais": "EUA",
+    "importancia": 5,
+    "link": "https://tecnoblog.net/noticias/muse-agora-pode-conversar-com-agentes-de-ia-de-outras-pessoas/",
+    "dica": "No futuro, o seu robô assistente poderá pedir comprovantes contábeis conversando direto com a IA do seu cliente."
+   },
+   {
+    "titulo": "DeepSeek planeja cobrar por uso excedente em seu aplicativo",
+    "explicacao": "A famosa IA chinesa DeepSeek vai começar a oferecer um modelo pago para quem usar muito o serviço, cobrando pelo que gastar em vez de assinatura mensal.",
+    "categoria": "China",
+    "empresa": "DeepSeek",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://technode.com/2026/12/22/deepseek-reportedly-plans-to-charge-consumers-for-the-first-time/"
+   },
+   {
+    "titulo": "ElevenLabs apresenta Eleven Lipsync para sincronia labial",
+    "explicacao": "Ferramenta ajusta o movimento dos lábios de uma pessoa em vídeo para bater perfeitamente com um áudio dublado em qualquer idioma.",
+    "categoria": "Áudio e voz",
+    "empresa": "ElevenLabs",
+    "pais": "EUA",
+    "importancia": 3,
+    "link": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
+    "dica": "Ideal para gravar um vídeo explicando uma regra fiscal em português e gerar uma versão perfeita em inglês para clientes estrangeiros."
+   },
+   {
+    "titulo": "Suno Studio 2.1 traz mais controle para criação de áudio e vídeo",
+    "explicacao": "A plataforma de geração de música por IA atualizou suas ferramentas para dar mais precisão no ajuste de vozes e elementos visuais.",
+    "categoria": "Áudio e voz",
+    "empresa": "Suno",
+    "pais": "EUA",
+    "importancia": 3,
+    "link": "https://www.producthunt.com/products/suno"
+   },
+   {
+    "titulo": "IA da OpenAI ajuda a analisar relatórios financeiros mais rápido",
+    "explicacao": "Empresas do setor financeiro estão usando modelos avançados da OpenAI para cruzar números e analisar documentos de negócios com 40% menos passos.",
+    "categoria": "Mercado e negócios",
+    "empresa": "OpenAI",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "dica": "Mostra como a IA está ficando mais confiável para auditoria e conferência de planilhas complexas no setor contábil."
+   },
+   {
+    "titulo": "Volcano Engine veKnow organiza dados de empresas para IAs",
+    "explicacao": "Divisão da ByteDance lançou um motor de conhecimento que transforma documentos internos em uma base organizada para robôs de IA consultarem.",
+    "categoria": "China",
+    "empresa": "ByteDance / Volcano Engine",
+    "pais": "China",
+    "importancia": 3,
+    "link": "https://pandaily.com/volcano-engine-veknow-knowledge-engine-enterprise-context-ai-agents",
+    "dica": "Você pode aplicar esse conceito para criar uma base de dados com toda a legislação tributária do seu estado e deixar a IA responder dúvidas."
+   },
+   {
+    "titulo": "Alibaba libera ferramenta gratuita para revisão de código",
+    "explicacao": "A gigante chinesa Alibaba disponibilizou no GitHub uma ferramenta que analisa códigos de sistemas para encontrar falhas de segurança e erros automaticamente.",
+    "categoria": "Programação",
+    "empresa": "Alibaba",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://github.com/alibaba/open-code-review",
+    "dica": "Útil para rodar nos seus projetos de apps e garantir que não haja brechas de segurança ou erros de lógica no código."
+   }
+  ]
+ },
+ {
   "dia": "2026-12-21",
   "frase": "O dia foi agitado: os modelos estão ficando mais rápidos para codificar, os assistentes aprenderam a enxergar sua câmera e, na China, a corrida por IAs ágeis e acessíveis segue a todo vapor!",
   "destaques": [
