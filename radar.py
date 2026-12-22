@@ -401,8 +401,16 @@ def nome_base(nome):
 def pais_de(criador):
     bruto = str(criador.get("country") or "").strip()
     pais = PAISES.get(bruto.upper(), bruto)
-    if not pais and EMPRESAS_CHINA.search(str(criador.get("name") or "")):
+    nome = str(criador.get("name") or "")
+    if not pais and EMPRESAS_CHINA.search(nome):
         pais = "China"
+    elif not pais and re.search(r"anthropic|openai|google|meta|xai|x\.ai|microsoft|amazon|nvidia|ibm|"
+                                r"perplexity|reka|liquid|ai2|allen|cohere_us|databricks|snowflake", nome, re.I):
+        pais = "EUA"
+    elif not pais and re.search(r"mistral", nome, re.I):
+        pais = "França"
+    elif not pais and re.search(r"cohere", nome, re.I):
+        pais = "Canadá"
     return pais
 
 
