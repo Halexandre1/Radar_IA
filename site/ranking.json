@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22",
+ "atualizado": "2026-12-23",
  "fonte": "Artificial Analysis",
  "link": "https://artificialanalysis.ai/leaderboards/models",
  "versao_indice": 5.1,
@@ -13,7 +13,7 @@
    "nota": 65.0,
    "aberto": false,
    "preco": 8.0,
-   "velocidade": 129.0,
+   "velocidade": 128.0,
    "lancamento": "2026-12-21",
    "pos": 1
   },
@@ -25,7 +25,7 @@
    "nota": 62.0,
    "aberto": false,
    "preco": 16.0,
-   "velocidade": 108.0,
+   "velocidade": 109.0,
    "lancamento": "2026-11-09",
    "pos": 2
   },
@@ -37,7 +37,7 @@
    "nota": 61.0,
    "aberto": false,
    "preco": 16.0,
-   "velocidade": 52.0,
+   "velocidade": 53.0,
    "lancamento": "2026-12-11",
    "pos": 3
   },
@@ -49,7 +49,7 @@
    "nota": 59.0,
    "aberto": false,
    "preco": 4.0,
-   "velocidade": 169.0,
+   "velocidade": 170.0,
    "lancamento": "2026-12-21",
    "pos": 4
   },
@@ -61,7 +61,7 @@
    "nota": 59.0,
    "aberto": false,
    "preco": 6.0,
-   "velocidade": 130.0,
+   "velocidade": 132.0,
    "lancamento": "2026-11-18",
    "pos": 5
   },
@@ -73,7 +73,7 @@
    "nota": 55.0,
    "aberto": false,
    "preco": 3.0,
-   "velocidade": 238.0,
+   "velocidade": 234.0,
    "lancamento": "2026-12-18",
    "pos": 6
   },
@@ -85,7 +85,7 @@
    "nota": 55.0,
    "aberto": false,
    "preco": 8.0,
-   "velocidade": 93.0,
+   "velocidade": 89.0,
    "lancamento": "2026-10-28",
    "pos": 7
   },
@@ -97,7 +97,7 @@
    "nota": 55.0,
    "aberto": false,
    "preco": 8.0,
-   "velocidade": 119.0,
+   "velocidade": 120.0,
    "lancamento": "2026-09-22",
    "pos": 8
   },
@@ -109,7 +109,7 @@
    "nota": 54.0,
    "aberto": false,
    "preco": 4.0,
-   "velocidade": 66.0,
+   "velocidade": 65.0,
    "lancamento": "2026-11-17",
    "pos": 9
   },
@@ -133,7 +133,7 @@
    "nota": 50.0,
    "aberto": false,
    "preco": 3.0,
-   "velocidade": 221.0,
+   "velocidade": 220.0,
    "lancamento": "2026-11-12",
    "pos": 11
   },
@@ -145,7 +145,7 @@
    "nota": 47.0,
    "aberto": false,
    "preco": 2.0,
-   "velocidade": 61.0,
+   "velocidade": 63.0,
    "lancamento": "2026-10-26",
    "pos": 12
   },
@@ -163,7 +163,7 @@
   },
   {
    "nome": "Kimi K3.2 Flash",
-   "versao": "Kimi K3.2 Flash",
+   "versao": "Kimi K3.2 Flash (Max)",
    "empresa": "Kimi",
    "pais": "China",
    "nota": 43.0,
@@ -181,7 +181,7 @@
    "nota": 43.0,
    "aberto": false,
    "preco": 1.38,
-   "velocidade": 89.0,
+   "velocidade": 91.0,
    "lancamento": "2026-12-03",
    "pos": 15
   },
@@ -193,7 +193,7 @@
    "nota": 43.0,
    "aberto": false,
    "preco": 4.0,
-   "velocidade": 35.0,
+   "velocidade": 33.0,
    "lancamento": "2026-10-23",
    "pos": 16
   },
@@ -205,7 +205,7 @@
    "nota": 40.0,
    "aberto": false,
    "preco": 8.0,
-   "velocidade": 101.0,
+   "velocidade": 110.0,
    "lancamento": "2026-10-12",
    "pos": 17
   },
@@ -217,7 +217,7 @@
    "nota": 39.0,
    "aberto": false,
    "preco": 2.25,
-   "velocidade": 86.0,
+   "velocidade": 85.0,
    "lancamento": "2026-11-16",
    "pos": 18
   },
@@ -229,7 +229,7 @@
    "nota": 38.0,
    "aberto": false,
    "preco": 0.52,
-   "velocidade": 228.0,
+   "velocidade": 216.0,
    "lancamento": "2026-12-14",
    "pos": 19
   },
@@ -241,7 +241,7 @@
    "nota": 37.0,
    "aberto": false,
    "preco": 0.14,
-   "velocidade": 281.0,
+   "velocidade": 283.0,
    "lancamento": "2026-12-08",
    "pos": 20
   }
@@ -250,7 +250,7 @@
  "china": [
   {
    "nome": "Kimi K3.2 Flash",
-   "versao": "Kimi K3.2 Flash",
+   "versao": "Kimi K3.2 Flash (Max)",
    "empresa": "Kimi",
    "pais": "China",
    "nota": 43.0,
@@ -268,7 +268,7 @@
    "nota": 43.0,
    "aberto": false,
    "preco": 1.38,
-   "velocidade": 89.0,
+   "velocidade": 91.0,
    "lancamento": "2026-12-03",
    "pos": 15
   },
@@ -280,7 +280,7 @@
    "nota": 43.0,
    "aberto": false,
    "preco": 4.0,
-   "velocidade": 35.0,
+   "velocidade": 33.0,
    "lancamento": "2026-10-23",
    "pos": 16
   },
@@ -292,7 +292,7 @@
    "nota": 39.0,
    "aberto": false,
    "preco": 2.25,
-   "velocidade": 86.0,
+   "velocidade": 85.0,
    "lancamento": "2026-11-16",
    "pos": 18
   },
@@ -304,12 +304,12 @@
    "nota": 38.0,
    "aberto": false,
    "preco": 0.52,
-   "velocidade": 228.0,
+   "velocidade": 216.0,
    "lancamento": "2026-12-14",
    "pos": 19
   }
  ],
  "mudancas": [],
- "primeira_vez": true,
+ "primeira_vez": false,
  "enviado_em": ""
 }

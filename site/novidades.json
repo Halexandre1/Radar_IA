@@ -1,5 +1,98 @@
 [
  {
+  "dia": "2026-12-23",
+  "frase": "Um dia recheado de novidades úteis: IAs mais afiadas para finanças, modelos chineses super velozes e ferramentas que facilitam criar apps direto do celular!",
+  "destaques": [
+   {
+    "titulo": "OpenAI lança ChatGPT especial para área financeira com GPT-6.3",
+    "explicacao": "A OpenAI atualizou a versão do ChatGPT focada em finanças. Agora ele analisa relatórios, pesquisa dados de empresas e faz contas complexas com muito mais precisão.",
+    "categoria": "Lançamento grande",
+    "empresa": "OpenAI",
+    "pais": "EUA",
+    "importancia": 5,
+    "link": "https://openai.com/index/chatgpt-financial-services-updates",
+    "dica": "Perfeito para você analisar balancetes, relatórios fiscais e dados de clientes de forma rápida e inteligente."
+   },
+   {
+    "titulo": "China lança Kimi K3.2 Flash: IA super rápida que supera rivais",
+    "explicacao": "A empresa chinesa Moonshot lançou um modelo de IA extremamente rápido que custa barato e teve desempenho superior ao DeepSeek em testes de raciocínio.",
+    "categoria": "China",
+    "empresa": "Moonshot AI",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://technode.com/2026/12/23/kimi-k3-2-flash-matches-moonshots-flagship-model-and-beats-deepseek-in-ai-benchmark/",
+    "dica": "Uma ótima opção de IA rápida para conectar aos aplicativos que você cria para automatizar rotinas."
+   },
+   {
+    "titulo": "Ideogram 4.6 agora transforma qualquer imagem em camadas editáveis",
+    "explicacao": "Nova versão do gerador de imagens consegue separar elementos e textos de fotos em camadas individuais, facilitando muito a edição.",
+    "categoria": "Imagem",
+    "empresa": "Ideogram",
+    "pais": "Canadá",
+    "importancia": 4,
+    "link": "https://www.producthunt.com/products/ideogram",
+    "dica": "Útil para criar e editar posts de divulgação ou materiais visuais para o seu escritório sem complicação."
+   },
+   {
+    "titulo": "Devin lança aplicativo para programar direto do iPhone e iPad",
+    "explicacao": "O robô programador Devin agora tem app para celular. Você pode dar instruções de código e aprovar alterações de qualquer lugar.",
+    "categoria": "Programação",
+    "empresa": "Cognition",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "dica": "Acompanhe e orientar o desenvolvimento dos seus apps pessoais mesmo quando estiver longe do computador."
+   },
+   {
+    "titulo": "Google libera tecnologia para clonar voz em poucos segundos",
+    "explicacao": "Novo recurso do Google Studio permite criar uma cópia digital da sua voz usando apenas um pequeno trecho gravado de 10 a 30 segundos.",
+    "categoria": "Áudio e voz",
+    "empresa": "Google",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://canaltech.com.br/inteligencia-artificial/como-clonar-a-voz-com-o-gemini/",
+    "dica": "Você pode usar sua voz clonada para gravar explicações em áudio sobre regras fiscais nos sistemas que criar."
+   },
+   {
+    "titulo": "Meta cria rede para conectar assistentes de IA de pessoas diferentes",
+    "explicacao": "A Meta apresentou o Muse Network, uma tecnologia que permite que o seu assistente de IA converse com o assistente de outra pessoa para marcar reuniões e fazer planos.",
+    "categoria": "Ferramenta prática",
+    "empresa": "Meta",
+    "pais": "EUA",
+    "importancia": 3,
+    "link": "https://canaltech.com.br/inteligencia-artificial/meta-cria-rede-para-conectar-o-seu-agente-do-muse-com-o-de-outra-pessoa/"
+   },
+   {
+    "titulo": "China libera códigos do modelo GLM-5.4 para a comunidade",
+    "explicacao": "A desenvolvedora chinesa Zhipu AI liberou o acesso gratuito ao seu novo modelo avançado de inteligência artificial de código aberto.",
+    "categoria": "China",
+    "empresa": "Zhipu AI",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://huggingface.co/zai-org/GLM-5.4"
+   },
+   {
+    "titulo": "Playyy traz tela interativa para criar sites e apresentações com IA",
+    "explicacao": "Uma nova ferramenta que reúne criação de slides, sites e designs em um só lugar usando comandos simples em texto.",
+    "categoria": "Ferramenta prática",
+    "empresa": "Playyy",
+    "pais": "EUA",
+    "importancia": 3,
+    "link": "https://www.producthunt.com/products/playyy",
+    "dica": "Ótimo para montar apresentações de relatórios contábeis de forma visual e super rápida."
+   },
+   {
+    "titulo": "Google Antigravity expande acesso a criadores de assistentes virtuais",
+    "explicacao": "Plataforma do Google que permite criar robôs de IA capazes de realizar tarefas autônomas ganha novas opções gratuitas e aplicativos.",
+    "categoria": "Programação",
+    "empresa": "Google",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://canaltech.com.br/inteligencia-artificial/o-que-e-o-google-antigravity-saiba-o-que-a-plataforma-de-agentes-de-ia-consegue-fazer/"
+   }
+  ]
+ },
+ {
   "dia": "2026-12-22",
   "frase": "Hoje o destaque é o avanço das IAs conversando entre si, novos modelos chineses ultrarrápidos e ferramentas incríveis para criar e monitorar seus apps direto do celular!",
   "destaques": [
