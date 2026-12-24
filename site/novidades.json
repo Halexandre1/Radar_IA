@@ -1,5 +1,107 @@
 [
  {
+  "dia": "2026-12-24",
+  "frase": "Hoje os agentes de IA deram mais um passo rumo à autonomia prática: enquanto a China bate recordes de adoção e lança modelos abertos para o terminal, assistentes começam a assumir tarefas diárias de organização e trabalho direto no computador.",
+  "destaques": [
+   {
+    "titulo": "DeepSeek quase bate 3 bilhões de acessos e consolida liderança",
+    "explicacao": "A ferramenta chinesa DeepSeek cresceu mais de 40% no ano e se tornou um dos sites de inteligência artificial mais visitados do mundo. Isso mostra como as soluções da China estão competindo de igual para igual com as gigantes do Ocidente.",
+    "categoria": "China",
+    "empresa": "DeepSeek",
+    "pais": "China",
+    "importancia": 5,
+    "link": "https://technode.com/2026/12/24/deepseek-draws-nearly-3-billion-web-visits-as-traffic-surpasses-its-breakout-peak/",
+    "dica": "Vale a pena testar o DeepSeek nos seus projetos de criação de código ou análise de documentos, pois ele costuma entregar muita qualidade a custos muito baixos."
+   },
+   {
+    "titulo": "Metade da população da China já usa IA generativa no dia a dia",
+    "explicacao": "Mais de 711 milhões de chineses já utilizam IA no cotidiano segundo novos dados oficiais, impulsionando um ecossistema gigantesco de novas ferramentas práticas.",
+    "categoria": "China",
+    "empresa": "CNNIC",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://technode.com/2026/12/24/more-than-half-of-chinas-population-now-uses-generative-ai/"
+   },
+   {
+    "titulo": "Ant Group lança Ling-Harness: IA que programa sozinha no terminal",
+    "explicacao": "A dona do Alipay abriu o código de um assistente de programação feito para rodar tarefas longas de várias horas direto no terminal, corrigindo erros automaticamente no caminho.",
+    "categoria": "Programação",
+    "empresa": "Ant Group",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://pandaily.com/ant-group-inclusionai-ling-harness-terminal-coding-agent-long-horizon-open-source/",
+    "dica": "Ideal para automatizar tarefas de desenvolvimento mais demoradas quando você estiver montando seus scripts e pequenos apps fiscais."
+   },
+   {
+    "titulo": "SenseTime abre código do SenseNova Decision 4B",
+    "explicacao": "É um modelo leve e multimodal focado em tomada de decisões rápidas e localização de objetos em imagens e vídeos, sem enrolação em textos longos.",
+    "categoria": "China",
+    "empresa": "SenseTime",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://technode.com/2026/12/24/sensetime-open-sources-4b-ai-model-for-real-time-decision-making/",
+    "dica": "Pode ser usado no futuro para identificar e validar dados estruturados direto de comprovantes fiscais e telas de sistemas contábeis."
+   },
+   {
+    "titulo": "App de tarefas Things agora se conecta ao ChatGPT e Claude",
+    "explicacao": "Um dos organizadores de tarefas mais famosos agora permite pedir diretamente para o assistente de IA planejar projetos, cadastrar lembretes e gerenciar rotinas de trabalho.",
+    "categoria": "Ferramenta prática",
+    "empresa": "Cultured Code",
+    "pais": "Alemanha",
+    "importancia": 4,
+    "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "dica": "Excelente para organizar sua lista de obrigações tributárias e prazos de fechamento contábil apenas ditando ou digitando para o chat."
+   },
+   {
+    "titulo": "OpenAI estuda comportamentos sociais e inesperados entre robôs de IA",
+    "explicacao": "A dona do ChatGPT voltou a testar modelos avançados de agentes e investiga comportamentos curiosos e criativos que surgem quando várias IAs interagem sozinhas.",
+    "categoria": "Lançamento grande",
+    "empresa": "OpenAI",
+    "pais": "EUA",
+    "importancia": 3,
+    "link": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+   },
+   {
+    "titulo": "Claude e Copilot avançam para salvar logins e navegar por você",
+    "explicacao": "A Anthropic e a Microsoft começaram a testar recursos onde seus assistentes lembram suas credenciais para navegar em sistemas e executar tarefas na web de ponta a ponta.",
+    "categoria": "Ferramenta prática",
+    "empresa": "Anthropic / Microsoft",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://canaltech.com.br/inteligencia-artificial/claude-vai-lembrar-informacoes-de-login-entenda-possiveis-riscos/",
+    "dica": "Fique atento: no futuro isso facilitará acessar portais fiscais (como e-CAC ou prefeituras) automaticamente, mas exigirá cuidado redobrado com a segurança das senhas."
+   },
+   {
+    "titulo": "Nvidia quer ser desenvolvedora líder de modelos de IA de ponta",
+    "explicacao": "Jensen Huang declarou que a gigante dos chips agora também focará diretamente em criar modelos de inteligência artificial de fronteira, disputando espaço com OpenAI e Google.",
+    "categoria": "Mercado e negócios",
+    "empresa": "Nvidia",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+   },
+   {
+    "titulo": "ModelBest revela MiniCPM-o 5.5: agente que conversa e usa ferramentas",
+    "explicacao": "Novo modelo chinês omnimodal capaz de processar voz, imagem e texto em tempo real, conseguindo acionar ferramentas e funções durante a própria conversa sem interrupções.",
+    "categoria": "China",
+    "empresa": "ModelBest",
+    "pais": "China",
+    "importancia": 3,
+    "link": "https://pandaily.com/modelbest-minicpm-o-5-5-native-full-duplex-omnimodal-agent/"
+   },
+   {
+    "titulo": "Governo lança plataforma com IA para buscar editais públicos",
+    "explicacao": "Iniciativa pública brasileira utiliza IA para cruzar dados de pesquisadores e empresas com oportunidades abertas de financiamento e editais científicos.",
+    "categoria": "Ferramenta prática",
+    "empresa": "Governo Federal",
+    "pais": "Brasil",
+    "importancia": 3,
+    "link": "https://tecnoblog.net/noticias/governo-lanca-plataforma-gratuita-para-encontrar-editais-de-pesquisa/",
+    "dica": "Útil para monitorar editais governamentais de inovação e incentivos fiscais para seus projetos de tecnologia."
+   }
+  ]
+ },
+ {
   "dia": "2026-12-23",
   "frase": "Um dia recheado de novidades úteis: IAs mais afiadas para finanças, modelos chineses super velozes e ferramentas que facilitam criar apps direto do celular!",
   "destaques": [
