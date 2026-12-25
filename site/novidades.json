@@ -1,5 +1,95 @@
 [
  {
+  "dia": "2026-12-25",
+  "frase": "A China segue a todo vapor com lançamentos de peso aberto e buscas baratas, enquanto os agentes autônomos ganham cada vez mais memória e espaço para trabalhar por nós.",
+  "destaques": [
+   {
+    "titulo": "DeepSeek lança busca por imagem via API pelo mesmo preço de texto",
+    "explicacao": "A DeepSeek liberou uma ferramenta para desenvolvedores buscarem imagens combinando fotos e texto. O destaque é o custo super baixo, igual ao de processar textos simples.",
+    "categoria": "China",
+    "empresa": "DeepSeek",
+    "pais": "China",
+    "importancia": 5,
+    "link": "https://technode.com/2026/12/26/deepseek-opens-image-search-api-to-developers-at-the-same-price-as-text-search/",
+    "dica": "Você pode usar essa API nos seus apps para permitir que clientes enviem fotos de notas ou comprovantes e o sistema encontre documentos parecidos no arquivo."
+   },
+   {
+    "titulo": "Baidu apresenta assistente que executa tarefas sozinho no trabalho",
+    "explicacao": "A Baidu revelou o Xiaoda, um assistente inteligente proativo que acompanha e avança pendências de trabalho por conta própria, já integrado a milhares de empresas.",
+    "categoria": "China",
+    "empresa": "Baidu",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://technode.com/2026/12/25/baidu-unveils-proactive-ai-assistant-as-its-enterprise-agent-platform-reaches-7000-companies/"
+   },
+   {
+    "titulo": "Alibaba cria IA de música que faz faixas de 10 minutos e imita sotaques",
+    "explicacao": "O HappyShrimp 2.0 gera músicas longas com altíssimo controle vocal, permitindo criar duetos e escolher sotaques regionais com precisão.",
+    "categoria": "Áudio e voz",
+    "empresa": "Alibaba",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://technode.com/2026/12/26/alibabas-new-ai-music-model-can-mimic-singing-styles-and-generate-10-minute-tracks/"
+   },
+   {
+    "titulo": "Tencent libera modelo aberto Hy4.1 Flash com janela gigante de 1M",
+    "explicacao": "A gigante chinesa colocou em código aberto um modelo enorme (220B) focado em eficiência e capaz de ler volumes monumentais de texto de uma só vez.",
+    "categoria": "Lançamento grande",
+    "empresa": "Tencent",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://pandaily.com/tencent-hunyuan-hy4-1-flash-open-weight-220b-parameters-1m-context/",
+    "dica": "Com suporte a 1 milhão de tokens de contexto, dá para analisar regulamentos tributários inteiros ou anos de balancetes sem estourar o limite de memória."
+   },
+   {
+    "titulo": "Zhipu AI disponibiliza pesos abertos do seu modelo gigante GLM-5.4",
+    "explicacao": "A Zhipu AI liberou publicamente o GLM-5.4 (com 754 bilhões de parâmetros), permitindo que empresas e pesquisadores usem tecnologia de ponta em servidores próprios.",
+    "categoria": "China",
+    "empresa": "Zhipu AI",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://pandaily.com/zhipu-ai-glm-5-4-open-weights-754b-loop-transformer/"
+   },
+   {
+    "titulo": "Vercel Drives traz armazenamento permanente de arquivos para agentes de IA",
+    "explicacao": "A plataforma Vercel lançou um sistema de armazenamento que permite que assistentes autônomos salvem e recuperem dados sem depender de ambientes isolados e complexos.",
+    "categoria": "Programação",
+    "empresa": "Vercel",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://www.producthunt.com/products/vercel",
+    "dica": "Se você cria apps com agentes que processam declarações fiscais, essa solução permite que o agente guarde relatórios e volte a mexer neles no dia seguinte."
+   },
+   {
+    "titulo": "Rabbit R1 tenta dar a volta por cima com o sistema operacional OS3",
+    "explicacao": "O aparelhinho de bolso de IA ganhou uma reformulação completa de software para finalmente cumprir a promessa de agir no computador e no celular pelo usuário.",
+    "categoria": "Ferramenta prática",
+    "empresa": "Rabbit",
+    "pais": "EUA",
+    "importancia": 3,
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update/"
+   },
+   {
+    "titulo": "Holanda proíbe venda de óculos inteligentes da Meta por privacidade",
+    "explicacao": "A justiça holandesa suspendeu as vendas dos óculos da Meta porque o aparelho gravava pessoas sem consentimento claro para treinar modelos de inteligência artificial.",
+    "categoria": "Mercado e negócios",
+    "empresa": "Meta",
+    "pais": "Holanda",
+    "importancia": 3,
+    "link": "https://tecnoblog.net/noticias/paises-baixos-proibem-venda-de-oculos-inteligentes-da-meta/"
+   },
+   {
+    "titulo": "Geely vai apresentar robô que recarrega carros elétricos sozinho",
+    "explicacao": "A montadora chinesa prepara para feiras de tecnologia um sistema robótico autônomo de recarga e uma nova plataforma de assistentes inteligentes para veículos.",
+    "categoria": "China",
+    "empresa": "Geely",
+    "pais": "China",
+    "importancia": 3,
+    "link": "https://technode.com/2026/12/26/geely-to-showcase-robotic-ev-charging-and-ai-agents-at-ces-2027/"
+   }
+  ]
+ },
+ {
   "dia": "2026-12-24",
   "frase": "Hoje os agentes de IA deram mais um passo rumo à autonomia prática: enquanto a China bate recordes de adoção e lança modelos abertos para o terminal, assistentes começam a assumir tarefas diárias de organização e trabalho direto no computador.",
   "destaques": [

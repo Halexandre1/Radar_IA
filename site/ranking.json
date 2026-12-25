@@ -1,9 +1,9 @@
 {
- "atualizado": "2026-12-24",
+ "atualizado": "2026-12-25",
  "fonte": "Artificial Analysis",
  "link": "https://artificialanalysis.ai/leaderboards/models",
  "versao_indice": 5.1,
- "total_modelos": 47,
+ "total_modelos": 48,
  "geral": [
   {
    "nome": "Claude Opus 5.6",
@@ -37,7 +37,7 @@
    "nota": 61.0,
    "aberto": false,
    "preco": 16.0,
-   "velocidade": 50.0,
+   "velocidade": 47.0,
    "lancamento": "2026-12-11",
    "pos": 3
   },
@@ -61,7 +61,7 @@
    "nota": 59.0,
    "aberto": false,
    "preco": 6.0,
-   "velocidade": 130.0,
+   "velocidade": 127.0,
    "lancamento": "2026-11-18",
    "pos": 5
   },
@@ -73,7 +73,7 @@
    "nota": 55.0,
    "aberto": false,
    "preco": 3.0,
-   "velocidade": 238.0,
+   "velocidade": 230.0,
    "lancamento": "2026-12-18",
    "pos": 6
   },
@@ -85,7 +85,7 @@
    "nota": 55.0,
    "aberto": false,
    "preco": 8.0,
-   "velocidade": 83.0,
+   "velocidade": 78.0,
    "lancamento": "2026-10-28",
    "pos": 7
   },
@@ -109,7 +109,7 @@
    "nota": 54.0,
    "aberto": false,
    "preco": 4.0,
-   "velocidade": 64.0,
+   "velocidade": 65.0,
    "lancamento": "2026-11-17",
    "pos": 9
   },
@@ -121,7 +121,7 @@
    "nota": 52.0,
    "aberto": false,
    "preco": 4.0,
-   "velocidade": 154.0,
+   "velocidade": 155.0,
    "lancamento": "2026-09-28",
    "pos": 10
   },
@@ -133,7 +133,7 @@
    "nota": 51.0,
    "aberto": false,
    "preco": 3.0,
-   "velocidade": 210.0,
+   "velocidade": 206.0,
    "lancamento": "2026-11-12",
    "pos": 11
   },
@@ -145,7 +145,7 @@
    "nota": 47.0,
    "aberto": false,
    "preco": 2.0,
-   "velocidade": 63.0,
+   "velocidade": 64.0,
    "lancamento": "2026-10-26",
    "pos": 12
   },
@@ -181,7 +181,7 @@
    "nota": 43.0,
    "aberto": false,
    "preco": 1.38,
-   "velocidade": 95.0,
+   "velocidade": 89.0,
    "lancamento": "2026-12-03",
    "pos": 15
   },
@@ -198,6 +198,18 @@
    "pos": 16
   },
   {
+   "nome": "Ling 3.3 Flash",
+   "versao": "Ling 3.3 Flash",
+   "empresa": "InclusionAI",
+   "pais": "China",
+   "nota": 41.0,
+   "aberto": false,
+   "preco": null,
+   "velocidade": null,
+   "lancamento": "2026-12-25",
+   "pos": 17
+  },
+  {
    "nome": "DeepSeek V4.1 Flash 1214",
    "versao": "DeepSeek V4.1 Flash 1214 (Max)",
    "empresa": "DeepSeek",
@@ -205,9 +217,9 @@
    "nota": 40.0,
    "aberto": false,
    "preco": 0.52,
-   "velocidade": 210.0,
+   "velocidade": 213.0,
    "lancamento": "2026-12-14",
-   "pos": 17
+   "pos": 18
   },
   {
    "nome": "Muse Wonder",
@@ -217,9 +229,9 @@
    "nota": 40.0,
    "aberto": false,
    "preco": 8.0,
-   "velocidade": 140.0,
+   "velocidade": 168.0,
    "lancamento": "2026-10-12",
-   "pos": 18
+   "pos": 19
   },
   {
    "nome": "Qwen4 Max",
@@ -229,20 +241,8 @@
    "nota": 39.0,
    "aberto": false,
    "preco": 2.25,
-   "velocidade": 85.0,
+   "velocidade": 81.0,
    "lancamento": "2026-11-16",
-   "pos": 19
-  },
-  {
-   "nome": "SubQ Savant 1.5",
-   "versao": "SubQ Savant 1.5",
-   "empresa": "Subquadratic",
-   "pais": "",
-   "nota": 38.0,
-   "aberto": false,
-   "preco": 0.2,
-   "velocidade": 153.0,
-   "lancamento": "2026-12-21",
    "pos": 20
   }
  ],
@@ -268,7 +268,7 @@
    "nota": 43.0,
    "aberto": false,
    "preco": 1.38,
-   "velocidade": 95.0,
+   "velocidade": 89.0,
    "lancamento": "2026-12-03",
    "pos": 15
   },
@@ -285,6 +285,18 @@
    "pos": 16
   },
   {
+   "nome": "Ling 3.3 Flash",
+   "versao": "Ling 3.3 Flash",
+   "empresa": "InclusionAI",
+   "pais": "China",
+   "nota": 41.0,
+   "aberto": false,
+   "preco": null,
+   "velocidade": null,
+   "lancamento": "2026-12-25",
+   "pos": 17
+  },
+  {
    "nome": "DeepSeek V4.1 Flash 1214",
    "versao": "DeepSeek V4.1 Flash 1214 (Max)",
    "empresa": "DeepSeek",
@@ -292,21 +304,9 @@
    "nota": 40.0,
    "aberto": false,
    "preco": 0.52,
-   "velocidade": 210.0,
+   "velocidade": 213.0,
    "lancamento": "2026-12-14",
-   "pos": 17
-  },
-  {
-   "nome": "Qwen4 Max",
-   "versao": "Qwen4 Max",
-   "empresa": "Alibaba",
-   "pais": "China",
-   "nota": 39.0,
-   "aberto": false,
-   "preco": 2.25,
-   "velocidade": 85.0,
-   "lancamento": "2026-11-16",
-   "pos": 19
+   "pos": 18
   }
  ],
  "mudancas": [],
