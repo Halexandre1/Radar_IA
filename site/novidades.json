@@ -1,5 +1,98 @@
 [
  {
+  "dia": "2026-12-26",
+  "frase": "O dia trouxe ótimas ferramentas para facilitar a rotina do escritório, com IAs que limpam planilhas e organizam PDFs, além da China acelerando com modelos abertos pesados!",
+  "destaques": [
+   {
+    "titulo": "China Unicom lança 'funcionário digital' que limpa planilhas",
+    "explicacao": "Um assistente de IA que roda direto no computador para organizar tabelas, limpar dados e agendar tarefas sem enviar informações para a nuvem.",
+    "categoria": "China",
+    "empresa": "China Unicom",
+    "pais": "China",
+    "importancia": 5,
+    "link": "https://pandaily.com/china-unicom-yuanjing-digital-employee-desktop-enterprise-agent",
+    "dica": "Ótimo para a área fiscal: ajuda na faxina de planilhas pesadas sem arriscar o sigilo dos dados dos clientes."
+   },
+   {
+    "titulo": "MinerU: Ferramenta grátis que transforma PDFs em texto para IA",
+    "explicacao": "Ela pega arquivos complicados em PDF ou do Word/Excel e converte tudo em um formato limpo que qualquer IA consegue ler com facilidade.",
+    "categoria": "Ferramenta prática",
+    "empresa": "OpenDataLab",
+    "pais": "China",
+    "importancia": 5,
+    "link": "https://github.com/opendatalab/MinerU",
+    "dica": "Você pode usar para extrair dados de relatórios fiscais longos em PDF e mandar direto para os seus apps de IA."
+   },
+   {
+    "titulo": "Google Flow: Crie vídeos com voz e música em 60 segundos",
+    "explicacao": "Uma nova ferramenta do Google que cria um vídeo completo apenas conversando com o sistema, já incluindo a narração e a trilha sonora.",
+    "categoria": "Vídeo",
+    "empresa": "Google",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://www.producthunt.com/products/google-flow",
+    "dica": "Excelente para criar pequenos vídeos explicativos sobre regras tributárias para os seus clientes nas redes sociais."
+   },
+   {
+    "titulo": "DeepSeek ganha busca por imagens com preço acessível",
+    "explicacao": "A empresa chinesa atualizou sua ferramenta para permitir pesquisas usando fotos ou partes de imagens pelo mesmo valor cobrado por buscas em texto.",
+    "categoria": "China",
+    "empresa": "DeepSeek",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://pandaily.com/deepseek-search-api-image-search-text-image-region-queries",
+    "dica": "Dá para integrar no seu sistema para localizar comprovantes ou documentos parecidos através de fotos."
+   },
+   {
+    "titulo": "Ant Group libera IA gratuita e potente que entende imagens",
+    "explicacao": "A dona do Alipay lançou um modelo de IA gigante (560 bilhões de parâmetros) com código aberto, capaz de processar textos muito longos e fotos.",
+    "categoria": "China",
+    "empresa": "Ant Group",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://pandaily.com/ant-group-inclusionai-ling-3-3-flash-multimodal-moe-open-source"
+   },
+   {
+    "titulo": "Automação gratuita para criar postagens no LinkedIn",
+    "explicacao": "Um conjunto de comandos para o assistente Claude que ajuda a escrever posts profissionais com tom natural e a analisar o seu perfil.",
+    "categoria": "Ferramenta prática",
+    "empresa": "Serge Bulaev",
+    "pais": "EUA",
+    "importancia": 3,
+    "link": "https://github.com/sergebulaev/linkedin-skills",
+    "dica": "Ótimo para manter sua presença profissional ativa no LinkedIn sem perder horas pensando no que escrever."
+   },
+   {
+    "titulo": "NeuTTS Mini: Nova IA leve para transformar texto em voz",
+    "explicacao": "Um aplicativo de demonstração que converte texto escrito em uma voz natural e fluida diretamente no seu navegador.",
+    "categoria": "Áudio e voz",
+    "empresa": "Neuphonic",
+    "pais": "Reino Unido",
+    "importancia": 3,
+    "link": "https://huggingface.co/spaces/neuphonic/neutts-mini-1"
+   },
+   {
+    "titulo": "Meta lança Astryx: Sistema de telas pronto para assistentes de IA",
+    "explicacao": "A Meta disponibilizou um conjunto de componentes visuais de código aberto para facilitar a criação de aplicativos que conversam com IAs.",
+    "categoria": "Programação",
+    "empresa": "Meta",
+    "pais": "EUA",
+    "importancia": 3,
+    "link": "https://github.com/meta/astryx",
+    "dica": "Pode te ajudar a desenhar telas bonitas para os seus aplicativos fiscais criados com ajuda de IA."
+   },
+   {
+    "titulo": "Pesquisadores pedem demissão por medo do avanço rápido da IA",
+    "explicacao": "Cientistas de grandes empresas de tecnologia estão deixando seus cargos preocupados que a velocidade do setor esteja superando os cuidados com segurança.",
+    "categoria": "Mercado e negócios",
+    "empresa": "Várias",
+    "pais": "EUA",
+    "importancia": 3,
+    "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+   }
+  ]
+ },
+ {
   "dia": "2026-12-25",
   "frase": "A China segue a todo vapor com lançamentos de peso aberto e buscas baratas, enquanto os agentes autônomos ganham cada vez mais memória e espaço para trabalhar por nós.",
   "destaques": [
