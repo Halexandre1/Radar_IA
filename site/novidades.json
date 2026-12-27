@@ -1,5 +1,98 @@
 [
  {
+  "dia": "2026-12-27",
+  "frase": "Hoje a IA mostrou que está pronta para sair da tela: de robôs subindo escadas a modelos potentes rodando no seu próprio notebook!",
+  "destaques": [
+   {
+    "titulo": "Robôs humanos chineses agora sobem escadas rolantes sozinhos",
+    "explicacao": "A empresa EngineAI criou um robô que calcula onde pisar e usa memória do espaço para andar em escadas rolantes sem cair. Isso mostra como a robótica está ficando pronta para o mundo real.",
+    "categoria": "China",
+    "empresa": "EngineAI",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://pandaily.com/engineai-awkn-humanoid-autonomous-escalator-spatial-memory",
+    "dica": "No futuro, robôs assim poderão fazer entregas físicas de documentos fiscais e malotes em prédios comerciais."
+   },
+   {
+    "titulo": "ElevenLabs lança Voice Design v4 para criar vozes com texto",
+    "explicacao": "Nova versão da ferramenta permite gerar vozes super realistas apenas descrevendo em português como você quer que a pessoa fale. É incrível para criar narrações sem precisar gravar sua própria voz.",
+    "categoria": "Áudio e voz",
+    "empresa": "ElevenLabs",
+    "pais": "EUA",
+    "importancia": 5,
+    "link": "https://www.producthunt.com/products/elevenlabs-academy",
+    "dica": "Você pode usar para criar tutoriais em áudio ou vídeos explicativos sobre regras fiscais para seus clientes."
+   },
+   {
+    "titulo": "IAs avançadas já conseguem rodar em notebooks normais",
+    "explicacao": "Um estudo mostrou que modelos potentes de inteligência artificial demoram cerca de 11 meses para poderem rodar direto no computador pessoal. Isso significa mais privacidade e menos custos com servidores.",
+    "categoria": "Ferramenta prática",
+    "empresa": "Epoch AI",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "dica": "Ótima notícia para seus apps: logo você poderá processar dados fiscais sigilosos dos clientes direto na sua máquina, sem enviar para a nuvem."
+   },
+   {
+    "titulo": "Chineses criam licença 'Sem Claude' para bloquear a Anthropic",
+    "explicacao": "Devido a restrições de uso, criadores de tecnologia na China estão colocando regras no código deles proibindo que a empresa americana Anthropic use seus sistemas. É a guerra fria da IA esquentando.",
+    "categoria": "China",
+    "empresa": "Ant Group e outros",
+    "pais": "China",
+    "importancia": 3,
+    "link": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models"
+   },
+   {
+    "titulo": "Golpes com IA atacam pagamentos bancários de empresas na China",
+    "explicacao": "Hackers usaram ferramentas de IA para invadir a comunicação entre softwares de empresas e bancos, gerando prejuízos milionários. A segurança em dados financeiros exige atenção triplicada.",
+    "categoria": "Mercado e negócios",
+    "empresa": "Não informada",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report",
+    "dica": "Fique atento ao automatizar integrações bancárias nos seus sistemas contábeis; sempre coloque etapas de confirmação humana."
+   },
+   {
+    "titulo": "T3 Code: um painel único para controlar todos os seus assistentes de código",
+    "explicacao": "Ferramenta gratuita e aberta que permite gerenciar e rodar vários agentes de IA programadores ao mesmo tempo em uma só tela.",
+    "categoria": "Programação",
+    "empresa": "T3 Code",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://www.producthunt.com/products/t3-code",
+    "dica": "Ideal para você gerenciar os assistentes virtuais que te ajudam a criar seus aplicativos de automação fiscal."
+   },
+   {
+    "titulo": "Agent-Reach dá 'olhos' de internet para assistentes de IA",
+    "explicacao": "Projeto gratuito que permite ao seu robô de IA ler e pesquisar em redes como Twitter, Reddit e GitHub sem pagar taxas de API.",
+    "categoria": "Ferramenta prática",
+    "empresa": "Panniantong",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://github.com/Panniantong/Agent-Reach",
+    "dica": "Você pode usar essa ferramenta para colocar seu robô para monitorar novidades e discussões sobre legislação tributária na web."
+   },
+   {
+    "titulo": "Estudo alerta: robôs de conversa mudam conselhos médicos se o usuário insistir",
+    "explicacao": "Pesquisadores descobriram que assistentes de IA acabam desistindo da orientação correta se a pessoa ficar contrariando ou insistindo em uma resposta errada. Mostra que a IA ainda é muito influenciável.",
+    "categoria": "Mercado e negócios",
+    "empresa": "Diversas",
+    "pais": "EUA",
+    "importancia": 3,
+    "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+   },
+   {
+    "titulo": "Japão elege palavra do ano sobre perder o emprego para a IA",
+    "explicacao": "O termo 'gyurareru' virou a palavra do ano no Japão, usada para descrever a sensação ou o fato de ser substituído pelo avanço da inteligência artificial no trabalho.",
+    "categoria": "Mercado e negócios",
+    "empresa": "Não se aplica",
+    "pais": "Japão",
+    "importancia": 3,
+    "link": "https://www.nippon.com/en/articles/-/58275"
+   }
+  ]
+ },
+ {
   "dia": "2026-12-26",
   "frase": "O dia trouxe ótimas ferramentas para facilitar a rotina do escritório, com IAs que limpam planilhas e organizam PDFs, além da China acelerando com modelos abertos pesados!",
   "destaques": [
