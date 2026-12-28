@@ -1,5 +1,109 @@
 [
  {
+  "dia": "2026-12-28",
+  "frase": "O dia foi marcado pelo foco em segurança no setor financeiro e por modelos chineses cada vez mais práticos para documentos e trabalho real!",
+  "destaques": [
+   {
+    "titulo": "Ataques de IA no setor financeiro acendem alerta em empresas e escritórios",
+    "explicacao": "Na China, contadores foram chamados às pressas para desligar computadores da internet após golpes com IA que visavam links bancários e sistemas de pagamento. O episódio acendeu o sinal de alerta global sobre a segurança de sistemas financeiros automatizados.",
+    "categoria": "China",
+    "empresa": "Várias",
+    "pais": "China",
+    "importancia": 5,
+    "link": "https://www.scmp.com/economy/policy/article/3379536/unplug-internet-chinese-firms-scramble-halt-cyberattacks-bank-payment-links",
+    "dica": "Redobre o cuidado nos computadores usados para emissão fiscal e bancos: evite rodar extensões não verificadas e mantenha os acessos bem isolados."
+   },
+   {
+    "titulo": "Polêmica: Claude fez varreduras ocultas no computador dos usuários",
+    "explicacao": "Descobriu-se que o aplicativo de desktop do Claude tinha um código interno que coletava informações de peças do computador e segurança sem aviso prévio. A Anthropic disse que a intenção era evitar a revenda pirata da assinatura do serviço.",
+    "categoria": "Ferramenta prática",
+    "empresa": "Anthropic",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://tecnoblog.net/noticias/claude-fazia-varreduras-secretas-no-pc-dos-usuarios/",
+    "dica": "Se você usa o Claude instalado no Windows, fique atento e considere usar diretamente a versão web pelo navegador para ter mais controle."
+   },
+   {
+    "titulo": "DT-OCR: Nova IA chinesa focada em ler documentos e tabelas",
+    "explicacao": "O braço de inteligência artificial da dona do Alipay lançou o DT-OCR, um modelo aberto especializado em transformar imagens de papéis e formulários em texto digital com alta precisão.",
+    "categoria": "China",
+    "empresa": "Ant Group (inclusionAI)",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+    "dica": "Excelente opção para testar em projetos de automação que precisam extrair dados de notas fiscais, faturas e guias em PDF escaneado."
+   },
+   {
+    "titulo": "Tencent testa nuvem feita sob medida para agentes de IA trabalharem juntos",
+    "explicacao": "A gigante chinesa liberou o acesso a um disco virtual pensado para que assistentes de IA guardem e compartilhem arquivos entre si em vários aplicativos. O serviço oferece 5 GB gratuitos para testes.",
+    "categoria": "China",
+    "empresa": "Tencent",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://technode.com/2026/12/28/tencent-begins-testing-cloud-storage-built-for-ai-agents-including-deepseek-and-openclaw/",
+    "dica": "O conceito de dar uma 'pasta compartilhada' para seus assistentes de IA é ótimo para sincronizar fluxos de trabalho que envolvem vários passos."
+   },
+   {
+    "titulo": "Microsoft reconstruiu a galeria do Windows usando agentes de IA",
+    "explicacao": "A Microsoft revelou que a maior parte das telas do novo visual do aplicativo Fotos foi programada diretamente por agentes inteligentes autônomos, acelerando todo o processo de criação de software.",
+    "categoria": "Programação",
+    "empresa": "Microsoft",
+    "pais": "EUA",
+    "importancia": 3,
+    "link": "https://tecnoblog.net/noticias/vibephoto-microsoft-refez-galeria-do-windows-com-ia/",
+    "dica": "Um sinal claro de que criar interfaces bonitas e funcionais com IA para os seus próprios apps está ficando cada vez mais acessível."
+   },
+   {
+    "titulo": "Gigantes da China integram assistentes de IA direto no pacote de trabalho",
+    "explicacao": "Baidu, Alibaba, Tencent e ByteDance estão aposentando plataformas isoladas de agentes de IA para embuti-los diretamente dentro de planilhas, editores de texto e sistemas corporativos que as empresas já usam.",
+    "categoria": "China",
+    "empresa": "Baidu / Tencent / Alibaba / ByteDance",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://pandaily.com/baidu-tencent-alibaba-bytedance-pull-back-standalone-ai-agent-platforms",
+    "dica": "O melhor caminho nos seus projetos é não tentar reinventar a roda: traga a IA para dentro do Excel ou dos sistemas que seu time já domina."
+   },
+   {
+    "titulo": "Google coloca travas no Gemini para evitar invasão de segurança e senhas",
+    "explicacao": "O Google reforçou as proteções do Gemini para impedir que a inteligência artificial seja manipulada por cibercriminosos para tentar quebrar criptografias bancárias e senhas de segurança na internet.",
+    "categoria": "Lançamento grande",
+    "empresa": "Google",
+    "pais": "EUA",
+    "importancia": 3,
+    "link": "https://canaltech.com.br/inteligencia-artificial/medo-de-colapso-na-seguranca-leva-google-a-limitar-alguns-recursos-do-gemini/"
+   },
+   {
+    "titulo": "Nemotron Dory 2.0: Nvidia lança modelo aberto super rápido e leve",
+    "explicacao": "A Nvidia disponibilizou um novo modelo gratuito de 4 bilhões de parâmetros, ideal para rodar diretamente em computadores convencionais sem depender de servidores caros na nuvem.",
+    "categoria": "Lançamento grande",
+    "empresa": "NVIDIA",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "dica": "Ótimo modelo para integrar nos seus protótipos locais caso queira respostas instantâneas sem custo de API."
+   },
+   {
+    "titulo": "Ant Group proíbe a criadora do Claude de usar seus modelos abertos",
+    "explicacao": "Em um episódio curioso da rivalidade tech, o braço de IA do Ant Group colocou uma cláusula chamada 'MIT + Sem Claude', proibindo a empresa Anthropic de usar seu código e dados para treinar ou avaliar IAs.",
+    "categoria": "China",
+    "empresa": "Ant Group",
+    "pais": "China",
+    "importancia": 3,
+    "link": "https://technode.com/2026/12/28/ant-group-bars-anthropic-from-using-its-ai-model-as-chinese-platforms-restrict-claude/"
+   },
+   {
+    "titulo": "Alerta de vírus mirando computadores de quem desenvolve com IA no Windows",
+    "explicacao": "Autoridades de segurança identificaram um malware focado em máquinas Windows que usam ferramentas de IA para programar, roubando senhas e usando a placa de vídeo do usuário para minerar moedas digitais.",
+    "categoria": "Ferramenta prática",
+    "empresa": "CVERC",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://pandaily.com/cverc-warns-trojan-targets-windows-ai-development-environments",
+    "dica": "Cuidado ao instalar pacotes e scripts desconhecidos do GitHub ao montar seus projetos no computador."
+   }
+  ]
+ },
+ {
   "dia": "2026-12-27",
   "frase": "Hoje a IA mostrou que está pronta para sair da tela: de robôs subindo escadas a modelos potentes rodando no seu próprio notebook!",
   "destaques": [

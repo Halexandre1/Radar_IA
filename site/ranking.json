@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27",
+ "atualizado": "2026-12-28",
  "fonte": "Artificial Analysis",
  "link": "https://artificialanalysis.ai/leaderboards/models",
  "versao_indice": 5.1,
@@ -49,7 +49,7 @@
    "nota": 59.0,
    "aberto": false,
    "preco": 4.0,
-   "velocidade": 170.0,
+   "velocidade": 169.0,
    "lancamento": "2026-12-21",
    "pos": 4
   },
@@ -61,7 +61,7 @@
    "nota": 59.0,
    "aberto": false,
    "preco": 6.0,
-   "velocidade": 121.0,
+   "velocidade": 116.0,
    "lancamento": "2026-11-18",
    "pos": 5
   },
@@ -73,7 +73,7 @@
    "nota": 55.0,
    "aberto": false,
    "preco": 3.0,
-   "velocidade": 223.0,
+   "velocidade": 220.0,
    "lancamento": "2026-12-18",
    "pos": 6
   },
@@ -85,7 +85,7 @@
    "nota": 55.0,
    "aberto": false,
    "preco": 8.0,
-   "velocidade": 70.0,
+   "velocidade": 73.0,
    "lancamento": "2026-10-28",
    "pos": 7
   },
@@ -97,7 +97,7 @@
    "nota": 55.0,
    "aberto": false,
    "preco": 8.0,
-   "velocidade": 114.0,
+   "velocidade": 117.0,
    "lancamento": "2026-09-22",
    "pos": 8
   },
@@ -109,7 +109,7 @@
    "nota": 54.0,
    "aberto": false,
    "preco": 4.0,
-   "velocidade": 76.0,
+   "velocidade": 80.0,
    "lancamento": "2026-11-17",
    "pos": 9
   },
@@ -121,7 +121,7 @@
    "nota": 52.0,
    "aberto": false,
    "preco": 4.0,
-   "velocidade": 148.0,
+   "velocidade": 155.0,
    "lancamento": "2026-09-28",
    "pos": 10
   },
@@ -133,7 +133,7 @@
    "nota": 51.0,
    "aberto": false,
    "preco": 3.0,
-   "velocidade": 187.0,
+   "velocidade": 182.0,
    "lancamento": "2026-11-12",
    "pos": 11
   },
@@ -145,7 +145,7 @@
    "nota": 47.0,
    "aberto": false,
    "preco": 2.0,
-   "velocidade": 71.0,
+   "velocidade": 73.0,
    "lancamento": "2026-10-26",
    "pos": 12
   },
@@ -169,7 +169,7 @@
    "nota": 44.0,
    "aberto": false,
    "preco": 0.52,
-   "velocidade": null,
+   "velocidade": 138.0,
    "lancamento": "2026-12-21",
    "pos": 14
   },
@@ -181,7 +181,7 @@
    "nota": 43.0,
    "aberto": false,
    "preco": 1.38,
-   "velocidade": 81.0,
+   "velocidade": 78.0,
    "lancamento": "2026-12-03",
    "pos": 15
   },
@@ -193,7 +193,7 @@
    "nota": 43.0,
    "aberto": false,
    "preco": 4.0,
-   "velocidade": 34.0,
+   "velocidade": 35.0,
    "lancamento": "2026-10-23",
    "pos": 16
   },
@@ -217,7 +217,7 @@
    "nota": 40.0,
    "aberto": false,
    "preco": 0.52,
-   "velocidade": 214.0,
+   "velocidade": 215.0,
    "lancamento": "2026-12-14",
    "pos": 18
   },
@@ -229,7 +229,7 @@
    "nota": 40.0,
    "aberto": false,
    "preco": 8.0,
-   "velocidade": 230.0,
+   "velocidade": 247.0,
    "lancamento": "2026-10-12",
    "pos": 19
   },
@@ -241,7 +241,7 @@
    "nota": 39.0,
    "aberto": false,
    "preco": 2.25,
-   "velocidade": 82.0,
+   "velocidade": 84.0,
    "lancamento": "2026-11-16",
    "pos": 20
   }
@@ -256,7 +256,7 @@
    "nota": 44.0,
    "aberto": false,
    "preco": 0.52,
-   "velocidade": null,
+   "velocidade": 138.0,
    "lancamento": "2026-12-21",
    "pos": 14
   },
@@ -268,7 +268,7 @@
    "nota": 43.0,
    "aberto": false,
    "preco": 1.38,
-   "velocidade": 81.0,
+   "velocidade": 78.0,
    "lancamento": "2026-12-03",
    "pos": 15
   },
@@ -280,7 +280,7 @@
    "nota": 43.0,
    "aberto": false,
    "preco": 4.0,
-   "velocidade": 34.0,
+   "velocidade": 35.0,
    "lancamento": "2026-10-23",
    "pos": 16
   },
@@ -304,12 +304,12 @@
    "nota": 40.0,
    "aberto": false,
    "preco": 0.52,
-   "velocidade": 214.0,
+   "velocidade": 215.0,
    "lancamento": "2026-12-14",
    "pos": 18
   }
  ],
  "mudancas": [],
  "primeira_vez": false,
- "enviado_em": ""
+ "enviado_em": "2026-12-28"
 }
