@@ -1,5 +1,106 @@
 [
  {
+  "dia": "2026-12-29",
+  "frase": "O dia foi marcado pelo domínio estrondoso dos modelos chineses no uso real e por soluções práticas que facilitam o desenvolvimento de apps sem exigir máquinas caras.",
+  "destaques": [
+   {
+    "titulo": "ChatGPT testa apps de iPhone direto na nuvem sem precisar de Mac",
+    "explicacao": "A OpenAI atualizou o Codex Cloud para permitir testar aplicativos de iOS direto pelo navegador. Isso elimina a necessidade de ter um computador caríssimo da Apple para quem cria apps com IA.",
+    "categoria": "Programação",
+    "empresa": "OpenAI",
+    "pais": "EUA",
+    "importancia": 5,
+    "link": "https://tecnoblog.net/noticias/chatgpt-permite-testar-apps-para-iphone-sem-precisar-de-um-mac/",
+    "dica": "Você pode criar pequenos protótipos de apps fiscais para iPhone direto nas suas conversas com a IA, sem gastar nada com hardware da Apple."
+   },
+   {
+    "titulo": "Ant Digital lança DT-OCR: modelo leve para ler documentos complexos",
+    "explicacao": "O braço de tecnologia do grupo Alibaba lançou um modelo aberto focado em extrair texto de documentos e tabelas com altíssima precisão. Ele é super compacto (0.8B) e roda com facilidade.",
+    "categoria": "China",
+    "empresa": "Ant Digital Technologies",
+    "pais": "China",
+    "importancia": 5,
+    "link": "https://pandaily.com/ant-digital-technologies-dt-ocr-1-0-document-parsing-model",
+    "dica": "Excelente para automatizar a leitura de relatórios fiscais, notas e comprovantes digitalizados com muito mais precisão e baixo custo."
+   },
+   {
+    "titulo": "Anthropic remove módulo espião polêmico do app do Claude",
+    "explicacao": "A empresa dona do Claude tirou do ar uma ferramenta oculta que coletava dados das peças do computador e antivírus dos usuários. A comunidade descobriu o recurso e a empresa recuou após duras críticas.",
+    "categoria": "Lançamento grande",
+    "empresa": "Anthropic",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://canaltech.com.br/inteligencia-artificial/app-do-claude-tinha-ferramenta-oculta-que-coletava-dados-do-pc-dos-usuarios/"
+   },
+   {
+    "titulo": "DeepSeek já domina mais da metade de todo o uso de IA no OpenRouter",
+    "explicacao": "A chinesa DeepSeek alcançou mais de 56% de todo o tráfego da plataforma OpenRouter, superando com folga modelos ocidentais. Seus modelos rápidos e baratos caíram de vez no gosto popular dos desenvolvedores.",
+    "categoria": "China",
+    "empresa": "DeepSeek",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://technode.com/2026/12/29/deepseek-accounts-for-more-than-half-of-all-ai-token-usage-on-openrouter/",
+    "dica": "Se você usa APIs para conectar IA nas suas planilhas ou apps, vale muito a pena testar a DeepSeek pelo custo-benefício imbatível."
+   },
+   {
+    "titulo": "Moonshot AI libera API do Kimi K3.2 Flash a preços minúsculos",
+    "explicacao": "A startup chinesa Moonshot liberou acesso à sua IA ultrarrápida cobrando centavos por milhões de palavras. Com dados em cache (reaproveitados), o desconto passa de 98%.",
+    "categoria": "China",
+    "empresa": "Moonshot AI",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://technode.com/2026/12/29/moonshot-ai-opens-kimi-k3-2-flash-api-with-output-pricing-of-1-20-per-million-tokens/"
+   },
+   {
+    "titulo": "NVIDIA lança NOCA: agente de IA aberto para controlar o computador",
+    "explicacao": "A Nvidia disponibilizou um agente de código aberto que automatiza cliques e tarefas no PC com foco em segurança. A ideia é deixar a IA fazer o trabalho repetitivo por você sem comprometer o sistema.",
+    "categoria": "Ferramenta prática",
+    "empresa": "Nvidia",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://www.producthunt.com/products/nvidia",
+    "dica": "Pode servir no futuro para preencher formulários fiscais repetitivos e baixar relatórios de sistemas do governo sem intervenção manual."
+   },
+   {
+    "titulo": "TinyASR: Telegram cria transcritor de voz offline com apenas 35 MB",
+    "explicacao": "O Telegram colocou no ar um modelo levíssimo que converte áudio em texto em 75 línguas direto no dispositivo, sem enviar áudio para a internet. Ele ocupa quase nada de espaço e protege sua privacidade.",
+    "categoria": "Áudio e voz",
+    "empresa": "Telegram",
+    "pais": "Emirados Árabes Unidos",
+    "importancia": 4,
+    "link": "https://www.producthunt.com/products/telegram-messenger",
+    "dica": "Ótimo para transcrever áudios longos de reuniões ou mensagens de clientes com sigilo total das informações."
+   },
+   {
+    "titulo": "Fone com IA que grava e transcreve conversas chega ao Brasil",
+    "explicacao": "A Anatel homologou o Nothing Ear (Note), fone de ouvido capaz de gravar e resumir reuniões e conversas mesmo sem o celular conectado. O produto traz a praticidade da IA direto para o ouvido.",
+    "categoria": "Ferramenta prática",
+    "empresa": "Nothing",
+    "pais": "Reino Unido",
+    "importancia": 3,
+    "link": "https://tecnoblog.net/noticias/fone-que-grava-e-transcreve-conversas-com-ia-e-homologado-no-brasil/"
+   },
+   {
+    "titulo": "Google confirma vazamento de código de testes do Gemini 4",
+    "explicacao": "O Google admitiu que invasores conseguiram copiar trechos de código experimental das próximas versões do Gemini em um ambiente de testes. O caso reforça o alerta sobre segurança interna nas gigantes de IA.",
+    "categoria": "Mercado e negócios",
+    "empresa": "Google",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+   },
+   {
+    "titulo": "Tencent usa lógica de programadores de IA para controlar robôs",
+    "explicacao": "A Tencent criou o Hypa, sistema que reaproveita a estrutura de agentes de código (como Claude Code) para dar comandos a robôs físicos na vida real. A inteligência usada para programar agora mexe braços mecânicos.",
+    "categoria": "China",
+    "empresa": "Tencent",
+    "pais": "China",
+    "importancia": 3,
+    "link": "https://technode.com/2026/12/29/tencent-adapts-claude-code-and-codex-frameworks-to-control-robots/"
+   }
+  ]
+ },
+ {
   "dia": "2026-12-28",
   "frase": "O dia foi marcado pelo foco em segurança no setor financeiro e por modelos chineses cada vez mais práticos para documentos e trabalho real!",
   "destaques": [

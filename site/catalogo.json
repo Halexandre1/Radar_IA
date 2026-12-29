@@ -1,5 +1,161 @@
 [
  {
+  "nome": "NVIDIA Open Computer Agent (NOCA)",
+  "link": "https://www.producthunt.com/products/nvidia",
+  "o_que_faz": "Agente inteligente de código aberto que automatiza ações no computador com foco em segurança.",
+  "categoria": "Produtividade",
+  "preco": "Código aberto",
+  "empresa": "Nvidia",
+  "pais": "EUA",
+  "adicionado_em": "2026-12-29",
+  "visto_em": "2026-12-29",
+  "mencoes": 1
+ },
+ {
+  "nome": "RAGFlow",
+  "link": "https://github.com/infiniflow/ragflow",
+  "o_que_faz": "Mecanismo completo para organizar documentos e fornecer contexto rápido e estruturado para agentes de IA responderem perguntas.",
+  "categoria": "Produtividade",
+  "preco": "Código aberto",
+  "empresa": "InfiniFlow",
+  "pais": "China",
+  "adicionado_em": "2026-12-29",
+  "visto_em": "2026-12-29",
+  "mencoes": 1
+ },
+ {
+  "nome": "ClipStyles",
+  "link": "https://www.producthunt.com/products/clipstyles",
+  "o_que_faz": "Editor de vídeo integrado ao Claude para montar reels e vídeos curtos prontos automaticamente.",
+  "categoria": "Vídeo",
+  "preco": "Não informado",
+  "empresa": "ClipStyles",
+  "pais": "EUA",
+  "adicionado_em": "2026-12-29",
+  "visto_em": "2026-12-29",
+  "mencoes": 1
+ },
+ {
+  "nome": "Latte",
+  "link": "https://www.producthunt.com/products/latte",
+  "o_que_faz": "Gerenciador de tarefas para enfileirar comandos de código no Claude Code e deixar rodando enquanto você dorme.",
+  "categoria": "Programação",
+  "preco": "Não informado",
+  "empresa": "Latte",
+  "pais": "EUA",
+  "adicionado_em": "2026-12-29",
+  "visto_em": "2026-12-29",
+  "mencoes": 1
+ },
+ {
+  "nome": "Step Code",
+  "link": "https://www.producthunt.com/products/step-3-5-flash",
+  "o_que_faz": "Agente de programação inteligente desenhado para executar tarefas longas e complexas de desenvolvimento de software.",
+  "categoria": "Programação",
+  "preco": "Não informado",
+  "empresa": "StepFun",
+  "pais": "China",
+  "adicionado_em": "2026-12-29",
+  "visto_em": "2026-12-29",
+  "mencoes": 1
+ },
+ {
+  "nome": "Kanti TTS",
+  "link": "https://kantiai.com/",
+  "o_que_faz": "Sintetizador de voz neural super minúsculo (a partir de 254 KB) que roda direto no processador comum sem GPU.",
+  "categoria": "Áudio e voz",
+  "preco": "Código aberto",
+  "empresa": "Kanti AI",
+  "pais": "EUA",
+  "adicionado_em": "2026-12-29",
+  "visto_em": "2026-12-29",
+  "mencoes": 1
+ },
+ {
+  "nome": "Marlin-4B",
+  "link": "https://github.com/simeronAI/marlin",
+  "o_que_faz": "Modelo de texto compacto e super rápido de 2.6 GB que supera concorrentes bem maiores rodando a 115 tokens por segundo.",
+  "categoria": "Texto e assistentes",
+  "preco": "Código aberto",
+  "empresa": "simeronAI",
+  "pais": "EUA",
+  "adicionado_em": "2026-12-29",
+  "visto_em": "2026-12-29",
+  "mencoes": 1
+ },
+ {
+  "nome": "MAGI-2",
+  "link": "https://huggingface.co/sand-ai/MAGI-2",
+  "o_que_faz": "Modelo aberto para geração de vídeos curtos a partir de descrições em texto.",
+  "categoria": "Vídeo",
+  "preco": "Código aberto",
+  "empresa": "sand-ai",
+  "pais": "Não informado",
+  "adicionado_em": "2026-12-29",
+  "visto_em": "2026-12-29",
+  "mencoes": 1
+ },
+ {
+  "nome": "Impeccable",
+  "link": "https://github.com/pbakaus/impeccable",
+  "o_que_faz": "Vocabulário de design para orientar agentes de código a criarem telas mais bonitas e sem erros visuais grotescos.",
+  "categoria": "Programação",
+  "preco": "Código aberto",
+  "empresa": "Paul Bakaus",
+  "pais": "EUA",
+  "adicionado_em": "2026-12-29",
+  "visto_em": "2026-12-29",
+  "mencoes": 1
+ },
+ {
+  "nome": "Hermes Agent",
+  "link": "https://github.com/NousResearch/hermes-agent",
+  "o_que_faz": "Framework de agente autônomo personalizável projetado para aprender e evoluir com os fluxos do usuário.",
+  "categoria": "Programação",
+  "preco": "Código aberto",
+  "empresa": "Nous Research",
+  "pais": "EUA",
+  "adicionado_em": "2026-12-29",
+  "visto_em": "2026-12-29",
+  "mencoes": 1
+ },
+ {
+  "nome": "Nuko",
+  "link": "https://www.producthunt.com/products/nuko",
+  "o_que_faz": "Ferramenta no navegador para criar animações e motion design pensada para integração com IA.",
+  "categoria": "Imagem",
+  "preco": "Não informado",
+  "empresa": "Nuko",
+  "pais": "Não informado",
+  "adicionado_em": "2026-12-29",
+  "visto_em": "2026-12-29",
+  "mencoes": 1
+ },
+ {
+  "nome": "Trinkets",
+  "link": "https://www.producthunt.com/products/trinkets",
+  "o_que_faz": "Biblioteca de pequenas ilustrações animadas em formato SVG para incrementar interfaces de aplicativos e sites.",
+  "categoria": "Imagem",
+  "preco": "Gratuito com limites",
+  "empresa": "Trinkets",
+  "pais": "Não informado",
+  "adicionado_em": "2026-12-29",
+  "visto_em": "2026-12-29",
+  "mencoes": 1
+ },
+ {
+  "nome": "LLaDA3.0-Live",
+  "link": "https://huggingface.co/inclusionAI/LLaDA3.0-Live",
+  "o_que_faz": "Modelo de conversão de texto em fala focado em gerar vozes realistas e naturais em tempo real.",
+  "categoria": "Áudio e voz",
+  "preco": "Código aberto",
+  "empresa": "inclusionAI",
+  "pais": "China",
+  "adicionado_em": "2026-12-29",
+  "visto_em": "2026-12-29",
+  "mencoes": 1
+ },
+ {
   "nome": "DT-OCR-1.0",
   "link": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
   "o_que_faz": "Lê imagens e documentos escaneados e converte tabelas e textos em dados organizados para computadores.",
@@ -8,8 +164,8 @@
   "empresa": "Ant Group (inclusionAI)",
   "pais": "China",
   "adicionado_em": "2026-12-28",
-  "visto_em": "2026-12-28",
-  "mencoes": 1
+  "visto_em": "2026-12-29",
+  "mencoes": 2
  },
  {
   "nome": "NVIDIA Nemotron Dory 2.0 (4B)",
@@ -94,6 +250,18 @@
   "adicionado_em": "2026-12-28",
   "visto_em": "2026-12-28",
   "mencoes": 1
+ },
+ {
+  "nome": "TinyASR",
+  "link": "https://huggingface.co/TelegramMessenger/TinyASR",
+  "o_que_faz": "Modelo leve de conversão de voz em texto desenvolvido pela equipe do Telegram.",
+  "categoria": "Áudio e voz",
+  "preco": "Código aberto",
+  "empresa": "Telegram",
+  "pais": "EUA",
+  "adicionado_em": "2026-12-27",
+  "visto_em": "2026-12-29",
+  "mencoes": 2
  },
  {
   "nome": "EngineAI AWKN",
@@ -258,18 +426,6 @@
   "categoria": "Programação",
   "preco": "Código aberto",
   "empresa": "NVIDIA",
-  "pais": "EUA",
-  "adicionado_em": "2026-12-27",
-  "visto_em": "2026-12-27",
-  "mencoes": 1
- },
- {
-  "nome": "TinyASR",
-  "link": "https://huggingface.co/TelegramMessenger/TinyASR",
-  "o_que_faz": "Modelo leve de conversão de voz em texto desenvolvido pela equipe do Telegram.",
-  "categoria": "Áudio e voz",
-  "preco": "Código aberto",
-  "empresa": "Telegram",
   "pais": "EUA",
   "adicionado_em": "2026-12-27",
   "visto_em": "2026-12-27",
@@ -1088,8 +1244,8 @@
   "empresa": "Moonshot AI",
   "pais": "China",
   "adicionado_em": "2026-12-22",
-  "visto_em": "2026-12-23",
-  "mencoes": 2
+  "visto_em": "2026-12-29",
+  "mencoes": 3
  },
  {
   "nome": "Google Antigravity",
