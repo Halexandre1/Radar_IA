@@ -1,5 +1,125 @@
 [
  {
+  "nome": "MarketingSkills",
+  "link": "https://github.com/coreyhaines31/marketingskills",
+  "o_que_faz": "Conjunto de habilidades e instruções de marketing para ensinar assistentes de IA a criar copys, estratégias de SEO e análise de vendas.",
+  "categoria": "Produtividade",
+  "preco": "Grátis",
+  "empresa": "Comunidade",
+  "pais": "EUA",
+  "adicionado_em": "2026-12-30",
+  "visto_em": "2026-12-30",
+  "mencoes": 1
+ },
+ {
+  "nome": "Qwen-Audio-4",
+  "link": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/",
+  "o_que_faz": "Modelos de IA focados em conversa por voz em tempo real, sintese de fala e transcrição rápida.",
+  "categoria": "Áudio e voz",
+  "preco": "Grátis",
+  "empresa": "Alibaba",
+  "pais": "China",
+  "adicionado_em": "2026-12-30",
+  "visto_em": "2026-12-30",
+  "mencoes": 1
+ },
+ {
+  "nome": "CPM-o Desktop",
+  "link": "https://www.producthunt.com/products/minicpm-4-0",
+  "o_que_faz": "Aplicativo para conversar por voz com o seu agente de IA enquanto ele executa tarefas no computador.",
+  "categoria": "Áudio e voz",
+  "preco": "Grátis",
+  "empresa": "OpenBMB",
+  "pais": "China",
+  "adicionado_em": "2026-12-30",
+  "visto_em": "2026-12-30",
+  "mencoes": 1
+ },
+ {
+  "nome": "workflou",
+  "link": "https://www.producthunt.com/products/workflou",
+  "o_que_faz": "Ferramenta visual para analisar a estrutura e o funcionamento de aplicativos criados por inteligência artificial.",
+  "categoria": "Produtividade",
+  "preco": "Grátis",
+  "empresa": "workflou",
+  "pais": "EUA",
+  "adicionado_em": "2026-12-30",
+  "visto_em": "2026-12-30",
+  "mencoes": 1
+ },
+ {
+  "nome": "Left on README",
+  "link": "https://www.producthunt.com/products/left-on-readme",
+  "o_que_faz": "Painel de controle para visualizar o uso e o custo financeiro dos seus agentes de programação.",
+  "categoria": "Produtividade",
+  "preco": "Grátis",
+  "empresa": "Product Hunt",
+  "pais": "EUA",
+  "adicionado_em": "2026-12-30",
+  "visto_em": "2026-12-30",
+  "mencoes": 1
+ },
+ {
+  "nome": "Tesser",
+  "link": "https://www.producthunt.com/products/tesser-2",
+  "o_que_faz": "Máquina na nuvem preparada para rodar agentes de programação e ambientes de desenvolvimento de software.",
+  "categoria": "Programação",
+  "preco": "Pago",
+  "empresa": "Tesser",
+  "pais": "EUA",
+  "adicionado_em": "2026-12-30",
+  "visto_em": "2026-12-30",
+  "mencoes": 1
+ },
+ {
+  "nome": "GitHub Copilot Automations for JetBrains",
+  "link": "https://www.producthunt.com/products/github-copilot",
+  "o_que_faz": "Extensão para agendar tarefas automáticas de código usando a IA do GitHub Copilot dentro do JetBrains.",
+  "categoria": "Programação",
+  "preco": "Pago",
+  "empresa": "GitHub",
+  "pais": "EUA",
+  "adicionado_em": "2026-12-30",
+  "visto_em": "2026-12-30",
+  "mencoes": 1
+ },
+ {
+  "nome": "Portrait Acting Studio",
+  "link": "https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio",
+  "o_que_faz": "Ferramenta para animar fotos e retratos estáticos dando movimento e expressões faciais.",
+  "categoria": "Imagem",
+  "preco": "Grátis",
+  "empresa": "Comunidade",
+  "pais": "Brasil",
+  "adicionado_em": "2026-12-30",
+  "visto_em": "2026-12-30",
+  "mencoes": 1
+ },
+ {
+  "nome": "Kimi Work / Life Sciences",
+  "link": "https://technode.com/2026/12/30/moonshot-ai-brings-kimi-into-drug-discovery-with-new-life-sciences-toolkit/",
+  "o_que_faz": "Assistente virtual com ferramentas conectadas a bancos de dados biomédicos e pesquisas científicas.",
+  "categoria": "Texto e assistentes",
+  "preco": "Grátis",
+  "empresa": "Moonshot AI",
+  "pais": "China",
+  "adicionado_em": "2026-12-30",
+  "visto_em": "2026-12-30",
+  "mencoes": 1
+ },
+ {
+  "nome": "LLaDA3.0-Air-Preview",
+  "link": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+  "o_que_faz": "Modelo de inteligência artificial de código aberto capaz de analisar texto e imagens.",
+  "categoria": "Texto e assistentes",
+  "preco": "Código aberto",
+  "empresa": "inclusionAI",
+  "pais": "China",
+  "adicionado_em": "2026-12-30",
+  "visto_em": "2026-12-30",
+  "mencoes": 1
+ },
+ {
   "nome": "NVIDIA Open Computer Agent (NOCA)",
   "link": "https://www.producthunt.com/products/nvidia",
   "o_que_faz": "Agente inteligente de código aberto que automatiza ações no computador com foco em segurança.",
@@ -260,8 +380,8 @@
   "empresa": "Telegram",
   "pais": "EUA",
   "adicionado_em": "2026-12-27",
-  "visto_em": "2026-12-29",
-  "mencoes": 2
+  "visto_em": "2026-12-30",
+  "mencoes": 3
  },
  {
   "nome": "EngineAI AWKN",
@@ -792,6 +912,18 @@
   "mencoes": 2
  },
  {
+  "nome": "MiniCPM-o 5.5",
+  "link": "https://pandaily.com/modelbest-minicpm-o-5-5-native-full-duplex-omnimodal-agent",
+  "o_que_faz": "Modelo de conversação por voz e visão que consegue acionar aplicativos e rotinas durante o bate-papo.",
+  "categoria": "Ferramenta prática",
+  "preco": "Gratuito com limites",
+  "empresa": "ModelBest",
+  "pais": "China",
+  "adicionado_em": "2026-12-24",
+  "visto_em": "2026-12-30",
+  "mencoes": 2
+ },
+ {
   "nome": "DeepSeek",
   "link": "https://technode.com/2026/12/24/deepseek-draws-nearly-3-billion-web-visits-as-traffic-surpasses-its-breakout-peak/",
   "o_que_faz": "Assistente de inteligência artificial poderoso e rápido para escrita, programação e raciocínio lógico.",
@@ -834,18 +966,6 @@
   "categoria": "Programação",
   "preco": "Código aberto",
   "empresa": "Ant Group",
-  "pais": "China",
-  "adicionado_em": "2026-12-24",
-  "visto_em": "2026-12-24",
-  "mencoes": 1
- },
- {
-  "nome": "MiniCPM-o 5.5",
-  "link": "https://pandaily.com/modelbest-minicpm-o-5-5-native-full-duplex-omnimodal-agent",
-  "o_que_faz": "Modelo de conversação por voz e visão que consegue acionar aplicativos e rotinas durante o bate-papo.",
-  "categoria": "Ferramenta prática",
-  "preco": "Gratuito com limites",
-  "empresa": "ModelBest",
   "pais": "China",
   "adicionado_em": "2026-12-24",
   "visto_em": "2026-12-24",

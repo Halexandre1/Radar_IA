@@ -1,5 +1,85 @@
 [
  {
+  "dia": "2026-12-30",
+  "frase": "Hoje a IA deu um passo gigante rumo ao controle por voz e ao uso offline, enquanto a China continua acelerando com modelos próprios super práticos!",
+  "destaques": [
+   {
+    "titulo": "Hackers invadem Google e roubam código-fonte de novos Gemini",
+    "explicacao": "Criminosos invadiram um ambiente de testes do Google e copiaram o código secreto de dois novos modelos de inteligência artificial. O Google afirmou que os dados dos usuários não foram afetados e o FBI investiga o caso.",
+    "categoria": "Mercado e negócios",
+    "empresa": "Google",
+    "pais": "EUA",
+    "importancia": 5,
+    "link": "https://canaltech.com.br/inteligencia-artificial/hackers-invadem-google-no-natal-e-roubam-codigo-de-modelos-do-gemini/"
+   },
+   {
+    "titulo": "ByteDance cria IA que gera mundos virtuais controlados por desenhos",
+    "explicacao": "A empresa dona do TikTok apresentou o SeedWorld, um sistema onde você desenha o caminho de um objeto na tela e a IA cria a animação inteira ao redor.",
+    "categoria": "China",
+    "empresa": "ByteDance",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://technode.com/2026/12/30/bytedances-seedworld-lets-users-draw-motion-paths-to-control-ai-generated-worlds/"
+   },
+   {
+    "titulo": "Google testa modo offline para usar o Gemini sem internet",
+    "explicacao": "O Google está preparando uma versão do Gemini que roda direto no chip do celular, permitindo fazer perguntas e tarefas mesmo se o aparelho estiver sem sinal.",
+    "categoria": "Ferramenta prática",
+    "empresa": "Google",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://canaltech.com.br/inteligencia-artificial/google-testa-modo-offline-no-gemini-para-conversar-com-ia-sem-internet/",
+    "dica": "Excelente para continuar usando a IA enquanto atende clientes em locais com sinal de internet fraco ou instável."
+   },
+   {
+    "titulo": "Alibaba lança IA de voz Qwen-Audio-4 treinada em chips próprios",
+    "explicacao": "A gigante chinesa lançou modelos capazes de conversar por voz em tempo real, transcrever áudios e traduzir com altíssima velocidade.",
+    "categoria": "Áudio e voz",
+    "empresa": "Alibaba",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/"
+   },
+   {
+    "titulo": "Pacote MarketingSkills ensina IA a fazer vendas e textos de divulgação",
+    "explicacao": "Um repositório aberto reuniu instruções prontas para ensinar assistentes de IA a criarem textos de vendas, anúncios e estratégias de marketing.",
+    "categoria": "Ferramenta prática",
+    "empresa": "Comunidade",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://github.com/coreyhaines31/marketingskills",
+    "dica": "Perfeito para o Herbert criar copys e divulgar seus novos aplicativos fiscais sem precisar contratar uma agência."
+   },
+   {
+    "titulo": "Comandar o computador por voz é a nova aposta contra o clique",
+    "explicacao": "Empresas como a OpenAI e a chinesa CyboPal criaram assistentes virtuais para você controlar programas e navegar no sistema apenas falando.",
+    "categoria": "Ferramenta prática",
+    "empresa": "CyboPal / OpenAI",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://technode.com/2026/12/30/openais-skydive-has-a-chinese-challenger-is-talking-the-new-clicking/"
+   },
+   {
+    "titulo": "Chefe de IA da Meta gera polêmica após vazar áudio sobre humanos",
+    "explicacao": "O executivo Alexandr Wang pediu desculpas após o vazamento de uma reunião onde dizia que os humanos 'são estúpidos' e que a IA vai assumir o controle dos negócios.",
+    "categoria": "Mercado e negócios",
+    "empresa": "Meta",
+    "pais": "EUA",
+    "importancia": 3,
+    "link": "https://tecnoblog.net/noticias/chefe-da-meta-chama-humanos-de-retardados-e-diz-que-ia-nos-suplantara-depois-pede-desculpas/"
+   },
+   {
+    "titulo": "Robôs humanoides serão mais lucrativos que carros, diz CEO da XPeng",
+    "explicacao": "A fabricante de veículos elétricos prevê que a venda de robôs com formato humano vai gerar mais lucro para a empresa do que a própria divisão de automóveis em até 4 anos.",
+    "categoria": "Mercado e negócios",
+    "empresa": "XPeng",
+    "pais": "China",
+    "importancia": 3,
+    "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+   }
+  ]
+ },
+ {
   "dia": "2026-12-29",
   "frase": "O dia foi marcado pelo domínio estrondoso dos modelos chineses no uso real e por soluções práticas que facilitam o desenvolvimento de apps sem exigir máquinas caras.",
   "destaques": [
