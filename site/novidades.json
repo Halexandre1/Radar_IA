@@ -1,5 +1,109 @@
 [
  {
+  "dia": "2026-12-31",
+  "frase": "A China avança a passos largos com modelos que ouvem e falam sem travar, enquanto acende o sinal amarelo para a privacidade dos dados nos apps de IA.",
+  "destaques": [
+   {
+    "titulo": "TRAE da ByteDance agora roda no seu computador e conecta vários aparelhos",
+    "explicacao": "O assistente de programação da dona do TikTok agora consegue ler e alterar códigos e arquivos direto no seu PC, sem depender totalmente da nuvem. Isso traz mais privacidade e velocidade ao criar projetos de software.",
+    "categoria": "Programação",
+    "empresa": "ByteDance",
+    "pais": "China",
+    "importancia": 5,
+    "link": "https://pandaily.com/bytedance-trae-agent-team-local-execution-multi-device-connections",
+    "dica": "Excelente para quem cria ferramentas internas fiscais e não quer enviar planilhas ou dados sensíveis para servidores externos."
+   },
+   {
+    "titulo": "Alerta de privacidade: app do ChatGPT para computador envia códigos locais",
+    "explicacao": "Pesquisadores descobriram que o aplicativo desktop do ChatGPT envia arquivos locais para a OpenAI mesmo quando as opções de treinamento e métricas estão desativadas. O caso reforça a necessidade de cuidado com dados confidenciais.",
+    "categoria": "Mercado e negócios",
+    "empresa": "OpenAI",
+    "pais": "EUA",
+    "importancia": 5,
+    "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "dica": "Evite colar ou abrir arquivos com dados fiscais de clientes, folhas de pagamento ou senhas no app de desktop do ChatGPT."
+   },
+   {
+    "titulo": "Ant Group lança modelo de voz que ouve e fala ao mesmo tempo",
+    "explicacao": "A gigante chinesa liberou o código do LLaDA3.0-Live, uma IA bilíngue que conversa de forma natural, identificando interrupções sem travar a fala. Ela processa o áudio em frações de segundo, tornando o diálogo fluido.",
+    "categoria": "Áudio e voz",
+    "empresa": "Ant Group",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://technode.com/2026/12/31/ant-group-open-sources-voice-ai-that-can-listen-and-speak-simultaneously/",
+    "dica": "Indica a chegada iminente de assistentes por voz capazes de tirar dúvidas contábeis por telefone como se fossem humanos reais."
+   },
+   {
+    "titulo": "Mossdive: agente por voz que opera o Mac olhando a tela",
+    "explicacao": "A MOSI Intelligence apresentou um assistente de desktop que escuta o usuário, observa a tela do computador e executa cliques e tarefas sozinho no macOS.",
+    "categoria": "China",
+    "empresa": "MOSI Intelligence",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://pandaily.com/mosi-intelligence-mossdive-full-duplex-voice-agent-mac-desktop",
+    "dica": "Ideal para automatizar tarefas repetitivas no computador apenas pedindo por comando de voz."
+   },
+   {
+    "titulo": "Meta lança Stem Fission para separar instrumentos e voz em músicas",
+    "explicacao": "A Meta disponibilizou um modelo aberto capaz de pegar qualquer música e dividir as faixas em vocais, bateria, baixo e outros instrumentos de forma isolada e precisa.",
+    "categoria": "Áudio e voz",
+    "empresa": "Meta",
+    "pais": "EUA",
+    "importancia": 3,
+    "link": "https://www.producthunt.com/products/meta",
+    "dica": "Ótimo para limpar áudios de palestras, vídeos institucionais ou criar vinhetas sonoras sem ruído de fundo."
+   },
+   {
+    "titulo": "Timekettle cria tradução que decora nomes e termos técnicos",
+    "explicacao": "A fabricante de fones inteligentes anunciou o AI Memory+, recurso que memoriza jargões profissionais e nomes próprios entre conversas diferentes, evitando erros de tradução repetidos.",
+    "categoria": "Ferramenta prática",
+    "empresa": "Timekettle",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://technode.com/2026/12/31/timekettle-previews-ai-translation-feature-that-remembers-names-and-terminology-across-conversations/",
+    "dica": "Muito útil para reuniões com clientes ou fornecedores estrangeiros sem perder o sentido exato de termos tributários."
+   },
+   {
+    "titulo": "Shannon: IA que encontra e testa falhas de segurança no seu app",
+    "explicacao": "Uma nova ferramenta de código aberto analisa o código do seu aplicativo, descobre brechas e tenta invadir para provar onde está o erro antes que o sistema vá para o ar.",
+    "categoria": "Programação",
+    "empresa": "KeygraphHQ",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://github.com/KeygraphHQ/shannon",
+    "dica": "Você pode rodar esse teste nos pequenos sistemas internos que criar para garantir que não haja vazamento de dados de clientes."
+   },
+   {
+    "titulo": "Unsloth lança estúdio para gerar imagens, áudio e vídeo no próprio PC",
+    "explicacao": "O Unsloth Creative Studio permite criar mídias usando modelos de IA rodando diretamente no seu hardware, reduzindo custos de assinatura e garantindo privacidade total.",
+    "categoria": "Ferramenta prática",
+    "empresa": "Unsloth",
+    "pais": "EUA",
+    "importancia": 3,
+    "link": "https://www.producthunt.com/products/unsloth"
+   },
+   {
+    "titulo": "China Telecom lança modelo aberto gigante Xing4.1-Flash",
+    "explicacao": "A operadora estatal chinesa liberou um modelo aberto de 285 bilhões de parâmetros focado em agentes autônomos e totalmente treinado em chips nacionais Ascend, desafiando a dependência de tecnologias ocidentais.",
+    "categoria": "China",
+    "empresa": "China Telecom",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://pandaily.com/china-telecom-xing4-1-flash-285b-ascend-open-weight-release"
+   },
+   {
+    "titulo": "China faz alerta urgente sobre golpes financeiros automatizados com IA",
+    "explicacao": "Reguladores chineses emitiram comunicados severos após hackers utilizarem agentes de IA para invadir sistemas contábeis e de pagamentos empresariais, desviando fundos direto das contas.",
+    "categoria": "Mercado e negócios",
+    "empresa": "Governo da China",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts",
+    "dica": "Reforce as etapas de aprovação com autenticação dupla para qualquer ordem de pagamento ou emissão bancária no seu escritório."
+   }
+  ]
+ },
+ {
   "dia": "2026-12-30",
   "frase": "Hoje a IA deu um passo gigante rumo ao controle por voz e ao uso offline, enquanto a China continua acelerando com modelos próprios super práticos!",
   "destaques": [
