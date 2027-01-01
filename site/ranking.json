@@ -1,9 +1,9 @@
 {
- "atualizado": "2026-12-31",
+ "atualizado": "2027-01-01",
  "fonte": "Artificial Analysis",
  "link": "https://artificialanalysis.ai/leaderboards/models",
  "versao_indice": 5.1,
- "total_modelos": 49,
+ "total_modelos": 50,
  "geral": [
   {
    "nome": "Claude Opus 5.6",
@@ -13,7 +13,7 @@
    "nota": 65.0,
    "aberto": false,
    "preco": 8.0,
-   "velocidade": 123.0,
+   "velocidade": 121.0,
    "lancamento": "2026-12-21",
    "pos": 1
   },
@@ -37,9 +37,21 @@
    "nota": 61.0,
    "aberto": false,
    "preco": 16.0,
-   "velocidade": 49.0,
+   "velocidade": 47.0,
    "lancamento": "2026-12-11",
    "pos": 3
+  },
+  {
+   "nome": "Grok 5",
+   "versao": "Grok 5 (High)",
+   "empresa": "SpaceX",
+   "pais": "",
+   "nota": 60.0,
+   "aberto": false,
+   "preco": 3.0,
+   "velocidade": 150.0,
+   "lancamento": "2026-12-31",
+   "pos": 4
   },
   {
    "nome": "Claude Sonnet 5.6",
@@ -49,9 +61,9 @@
    "nota": 59.0,
    "aberto": false,
    "preco": 4.0,
-   "velocidade": 167.0,
+   "velocidade": 166.0,
    "lancamento": "2026-12-21",
-   "pos": 4
+   "pos": 5
   },
   {
    "nome": "Gemini 4 Neon",
@@ -61,9 +73,9 @@
    "nota": 59.0,
    "aberto": false,
    "preco": 6.0,
-   "velocidade": 108.0,
+   "velocidade": 116.0,
    "lancamento": "2026-11-18",
-   "pos": 5
+   "pos": 6
   },
   {
    "nome": "Gemini Helium",
@@ -73,9 +85,9 @@
    "nota": 55.0,
    "aberto": false,
    "preco": 3.0,
-   "velocidade": 219.0,
+   "velocidade": 227.0,
    "lancamento": "2026-12-18",
-   "pos": 6
+   "pos": 7
   },
   {
    "nome": "Gemini 4 Carbon",
@@ -85,9 +97,9 @@
    "nota": 55.0,
    "aberto": false,
    "preco": 8.0,
-   "velocidade": 73.0,
+   "velocidade": 78.0,
    "lancamento": "2026-10-28",
-   "pos": 7
+   "pos": 8
   },
   {
    "nome": "Claude Opus 5.5",
@@ -99,7 +111,7 @@
    "preco": 8.0,
    "velocidade": 120.0,
    "lancamento": "2026-09-22",
-   "pos": 8
+   "pos": 9
   },
   {
    "nome": "GPT-6.2 Sol",
@@ -109,9 +121,9 @@
    "nota": 54.0,
    "aberto": false,
    "preco": 4.0,
-   "velocidade": 81.0,
+   "velocidade": 80.0,
    "lancamento": "2026-11-17",
-   "pos": 9
+   "pos": 10
   },
   {
    "nome": "Claude Sonnet 5.5",
@@ -121,9 +133,9 @@
    "nota": 52.0,
    "aberto": false,
    "preco": 4.0,
-   "velocidade": 162.0,
+   "velocidade": 160.0,
    "lancamento": "2026-09-28",
-   "pos": 10
+   "pos": 11
   },
   {
    "nome": "Gemini 4 Hydrogen",
@@ -133,9 +145,9 @@
    "nota": 51.0,
    "aberto": false,
    "preco": 3.0,
-   "velocidade": 189.0,
+   "velocidade": 197.0,
    "lancamento": "2026-11-12",
-   "pos": 11
+   "pos": 12
   },
   {
    "nome": "GPT-6.1 Terra",
@@ -145,9 +157,9 @@
    "nota": 47.0,
    "aberto": false,
    "preco": 2.0,
-   "velocidade": 73.0,
+   "velocidade": 71.0,
    "lancamento": "2026-10-26",
-   "pos": 12
+   "pos": 13
   },
   {
    "nome": "Muse Wonder Full",
@@ -159,7 +171,7 @@
    "preco": null,
    "velocidade": null,
    "lancamento": "2026-10-12",
-   "pos": 13
+   "pos": 14
   },
   {
    "nome": "Kimi K3.2 Flash",
@@ -169,9 +181,9 @@
    "nota": 44.0,
    "aberto": false,
    "preco": 0.52,
-   "velocidade": 150.0,
+   "velocidade": 153.0,
    "lancamento": "2026-12-21",
-   "pos": 14
+   "pos": 15
   },
   {
    "nome": "MiniMax-M4",
@@ -181,9 +193,9 @@
    "nota": 43.0,
    "aberto": false,
    "preco": 1.38,
-   "velocidade": 79.0,
+   "velocidade": 78.0,
    "lancamento": "2026-12-03",
-   "pos": 15
+   "pos": 16
   },
   {
    "nome": "Kimi K3.1 Pro",
@@ -193,9 +205,9 @@
    "nota": 43.0,
    "aberto": false,
    "preco": 4.0,
-   "velocidade": 37.0,
+   "velocidade": 38.0,
    "lancamento": "2026-10-23",
-   "pos": 16
+   "pos": 17
   },
   {
    "nome": "Ling 3.3 Flash",
@@ -205,9 +217,9 @@
    "nota": 41.0,
    "aberto": false,
    "preco": 0.61,
-   "velocidade": 198.0,
+   "velocidade": 199.0,
    "lancamento": "2026-12-25",
-   "pos": 17
+   "pos": 18
   },
   {
    "nome": "DeepSeek V4.1 Flash 1214",
@@ -217,9 +229,9 @@
    "nota": 40.0,
    "aberto": false,
    "preco": 0.52,
-   "velocidade": 224.0,
+   "velocidade": 225.0,
    "lancamento": "2026-12-14",
-   "pos": 18
+   "pos": 19
   },
   {
    "nome": "Muse Wonder",
@@ -229,20 +241,8 @@
    "nota": 40.0,
    "aberto": false,
    "preco": 8.0,
-   "velocidade": 250.0,
+   "velocidade": 245.0,
    "lancamento": "2026-10-12",
-   "pos": 19
-  },
-  {
-   "nome": "Qwen4 Max",
-   "versao": "Qwen4 Max",
-   "empresa": "Alibaba",
-   "pais": "China",
-   "nota": 39.0,
-   "aberto": false,
-   "preco": 2.25,
-   "velocidade": 89.0,
-   "lancamento": "2026-11-16",
    "pos": 20
   }
  ],
@@ -256,9 +256,9 @@
    "nota": 44.0,
    "aberto": false,
    "preco": 0.52,
-   "velocidade": 150.0,
+   "velocidade": 153.0,
    "lancamento": "2026-12-21",
-   "pos": 14
+   "pos": 15
   },
   {
    "nome": "MiniMax-M4",
@@ -268,9 +268,9 @@
    "nota": 43.0,
    "aberto": false,
    "preco": 1.38,
-   "velocidade": 79.0,
+   "velocidade": 78.0,
    "lancamento": "2026-12-03",
-   "pos": 15
+   "pos": 16
   },
   {
    "nome": "Kimi K3.1 Pro",
@@ -280,9 +280,9 @@
    "nota": 43.0,
    "aberto": false,
    "preco": 4.0,
-   "velocidade": 37.0,
+   "velocidade": 38.0,
    "lancamento": "2026-10-23",
-   "pos": 16
+   "pos": 17
   },
   {
    "nome": "Ling 3.3 Flash",
@@ -292,9 +292,9 @@
    "nota": 41.0,
    "aberto": false,
    "preco": 0.61,
-   "velocidade": 198.0,
+   "velocidade": 199.0,
    "lancamento": "2026-12-25",
-   "pos": 17
+   "pos": 18
   },
   {
    "nome": "DeepSeek V4.1 Flash 1214",
@@ -304,12 +304,12 @@
    "nota": 40.0,
    "aberto": false,
    "preco": 0.52,
-   "velocidade": 224.0,
+   "velocidade": 225.0,
    "lancamento": "2026-12-14",
-   "pos": 18
+   "pos": 19
   }
  ],
  "mudancas": [],
  "primeira_vez": false,
- "enviado_em": "2026-12-28"
+ "enviado_em": "2027-01-01"
 }

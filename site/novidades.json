@@ -1,5 +1,107 @@
 [
  {
+  "dia": "2027-01-01",
+  "frase": "Hoje o dia lembra que o mundo aberto não para de crescer, mas reforça que todo cuidado com os dados dos nossos clientes ainda é pouco!",
+  "destaques": [
+   {
+    "titulo": "River-1-Base: Novo supermodelo aberto com 2,66 trilhões de parâmetros",
+    "explicacao": "A River AI liberou os pesos de um modelo de linguagem colossal, mostrando que modelos abertos continuam crescendo a passos largos. Ele promete rivalizar com os maiores sistemas proprietários do mundo sem trancar a tecnologia a sete chaves.",
+    "categoria": "Lançamento grande",
+    "empresa": "River AI",
+    "pais": "EUA",
+    "importancia": 5,
+    "link": "https://river.ai/river-1-base",
+    "dica": "Vale acompanhar para ver quando versões menores ou quantizadas (comprimidas) surgirem para rodar tarefas pesadas de análise de dados no seu computador."
+   },
+   {
+    "titulo": "Anthropic admite vazamento involuntário de dados do Claude para terceiros",
+    "explicacao": "A criadora do Claude revelou que enviou por engano títulos de conversas e dados de localização para uma empresa de segurança antifraude durante dois anos. O caso serve de alerta sério sobre privacidade ao lidar com informações confidenciais.",
+    "categoria": "Mercado e negócios",
+    "empresa": "Anthropic",
+    "pais": "EUA",
+    "importancia": 5,
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "dica": "Atenção redobrada na área fiscal: nunca cole nomes reais de clientes, CNPJs ou dados tributários sensíveis nos títulos e chats sem antes mascarar essas informações."
+   },
+   {
+    "titulo": "Huawei atinge velocidade recorde de 5.000 tokens/s com o DeepSeek",
+    "explicacao": "Usando seu chip próprio Atlas 650E, a Huawei conseguiu acelerar o processamento do modelo DeepSeek-V4.1-Flash a marcas impressionantes com janelas de texto longas. Isso demonstra que a China está contornando as restrições de chips americanos com otimização pesada de hardware nacional.",
+    "categoria": "China",
+    "empresa": "Huawei",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://pandaily.com/huawei-ascend-atlas-650e-deepseek-v4-1-flash-inference-optimization"
+   },
+   {
+    "titulo": "Rednote (Xiaohongshu) vira potência silenciosa em IA de código aberto",
+    "explicacao": "Conhecida como o 'Instagram chinês' voltado para estilo de vida, a Rednote alcançou quase 11 milhões de downloads no Hugging Face com sua família de modelos Dots. Gigantes chinesas de consumo estão investindo pesado em IA básica e surpreendendo o mercado global.",
+    "categoria": "China",
+    "empresa": "Rednote (Xiaohongshu)",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models"
+   },
+   {
+    "titulo": "React Bits: Biblioteca gigante de componentes visuais para humanos e IAs",
+    "explicacao": "Um repositório com centenas de componentes visuais animados para React e Next.js, desenhados para que tanto desenvolvedores quanto agentes de IA possam integrá-los facilmente em projetos. É um acelerador incrível para quem constrói telas modernas.",
+    "categoria": "Programação",
+    "empresa": "DavidHDev",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://github.com/DavidHDev/react-bits",
+    "dica": "Perfeito para colar os componentes nos prompts do Claude ou ChatGPT quando você estiver montando a interface visual dos seus aplicativos fiscais."
+   },
+   {
+    "titulo": "Unsloth atualiza suporte para treinar e rodar modelos locais mais rápido",
+    "explicacao": "O projeto Unsloth, que permite treinar e rodar modelos de IA consumindo muito menos memória do computador, adicionou suporte para novas famílias de modelos como DeepSeek-V4.1 e Qwen. Ele democratiza o uso de IA avançada em computadores comuns.",
+    "categoria": "Programação",
+    "empresa": "Unsloth AI",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://github.com/unslothai/unsloth"
+   },
+   {
+    "titulo": "Hugging Face lança Speech-to-Speech para criar assistentes de voz abertos",
+    "explicacao": "Um projeto aberto completo que ensina e facilita a construção de agentes que escutam e respondem por voz em tempo real. A ferramenta usa modelos gratuitos e abertos, reduzindo a dependência de APIs caras de grandes empresas.",
+    "categoria": "Áudio e voz",
+    "empresa": "Hugging Face",
+    "pais": "França",
+    "importancia": 4,
+    "link": "https://github.com/huggingface/speech-to-speech",
+    "dica": "Pode ser usado no futuro para criar um assistente por voz que tira dúvidas contábeis ou consulta o status de certidões enquanto você dirige ou faz outras tarefas."
+   },
+   {
+    "titulo": "Autumn: Ferramenta gratuita para controlar o Windows por comando de voz",
+    "explicacao": "Uma solução de código aberto que permite operar o sistema operacional Windows usando apenas a voz, sem precisar clicar ou digitar o tempo todo. É uma alternativa livre e personalizável para automação de tarefas cotidianas.",
+    "categoria": "Ferramenta prática",
+    "empresa": "Comunidade Open Source",
+    "pais": "EUA",
+    "importancia": 3,
+    "link": "https://www.producthunt.com/products/autumn-5",
+    "dica": "Útil para automatizar comandos repetitivos no computador durante rotinas fiscais pesadas sem depender de cliques manuais."
+   },
+   {
+    "titulo": "NVIDIA SkillEvaluator: Teste de segurança e qualidade para agentes de IA",
+    "explicacao": "A NVIDIA publicou uma estrutura para avaliar habilidades de agentes de IA, detectando falhas de segurança e respostas confusas antes que eles entrem em produção. Ajuda a garantir que assistentes autônomos não cometam erros graves.",
+    "categoria": "Programação",
+    "empresa": "NVIDIA",
+    "pais": "EUA",
+    "importancia": 3,
+    "link": "https://github.com/NVIDIA/SkillEvaluator"
+   },
+   {
+    "titulo": "DoTell: Lousa infinita onde a IA mapeia e estrutura suas ideias",
+    "explicacao": "Uma ferramenta visual interativa em que você despeja pensamentos e a IA organiza os conceitos em mapas mentais e diagramas claros. Facilita o planejamento de novos projetos e o alinhamento de processos complexos.",
+    "categoria": "Ferramenta prática",
+    "empresa": "DoTell",
+    "pais": "EUA",
+    "importancia": 3,
+    "link": "https://www.producthunt.com/products/dotell",
+    "dica": "Excelente para desenhar o fluxo de um novo aplicativo de auditoria ou mapear a esteira de entrega de declarações fiscais."
+   }
+  ]
+ },
+ {
   "dia": "2026-12-31",
   "frase": "A China avança a passos largos com modelos que ouvem e falam sem travar, enquanto acende o sinal amarelo para a privacidade dos dados nos apps de IA.",
   "destaques": [
