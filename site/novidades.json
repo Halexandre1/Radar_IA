@@ -1,5 +1,109 @@
 [
  {
+  "dia": "2027-01-02",
+  "frase": "O dia foi marcado pelo avanço dos agentes chineses que controlam o computador sozinhos e pelo lembrete de que a segurança dos nossos dados continua sendo prioridade.",
+  "destaques": [
+   {
+    "titulo": "Alibaba lança SkyCUA: agente que controla o PC até 4x mais rápido",
+    "explicacao": "A equipe da Alibaba liberou de graça um sistema de IA inteligente que consegue enxergar a tela e mexer no mouse e teclado pelo computador com muita rapidez. Isso ajuda a automatizar tarefas repetitivas em sites e programas de escritório.",
+    "categoria": "China",
+    "empresa": "Alibaba",
+    "pais": "China",
+    "importancia": 5,
+    "link": "https://pandaily.com/alibaba-accio-skycua-dual-speed-real-time-computer-use-agent",
+    "dica": "Pode ser o embrião para automatizar cliques repetitivos em portais do governo e preencher dados fiscais sozinho."
+   },
+   {
+    "titulo": "Ant Group abre o código do LLaDA3.0-Live, IA de voz ultrarrápida",
+    "explicacao": "A dona do Alipay lançou um modelo de voz aberto que conversa naturalmente sem pausas incômodas e ainda consegue delegar tarefas para outros sistemas. Ele funciona em chinês, inglês e vários dialetos.",
+    "categoria": "Áudio e voz",
+    "empresa": "Ant Group",
+    "pais": "China",
+    "importancia": 4,
+    "link": "https://pandaily.com/ant-group-llada3-live-full-duplex-speech-model-open-source",
+    "dica": "Útil para entender como o atendimento por voz com IA no WhatsApp e telefone está ficando cada vez mais humano."
+   },
+   {
+    "titulo": "Tencent WorkBuddy conecta modelo DeepSeek sem precisar configurar API",
+    "explicacao": "A plataforma de trabalho da Tencent agora vem integrada com a infraestrutura da China Unicom, liberando o uso de modelos como o DeepSeek de forma direta e sem dor de cabeça técnica com chaves de acesso.",
+    "categoria": "China",
+    "empresa": "Tencent / China Unicom",
+    "pais": "China",
+    "importancia": 3,
+    "link": "https://pandaily.com/china-unicom-yuanjing-computing-tencent-workbuddy-model-access"
+   },
+   {
+    "titulo": "Gravador inteligente Plaud sofre invasão e expõe áudios de clientes",
+    "explicacao": "A empresa dona do gravador com IA mais famoso do mercado confirmou um vazamento de dados. Hackers podem ter acessado gravações confidenciais, transcrições e resumos gerados pela ferramenta.",
+    "categoria": "Mercado e negócios",
+    "empresa": "Plaud",
+    "pais": "EUA",
+    "importancia": 5,
+    "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "dica": "Cuidado ao gravar reuniões com clientes ou dados contábeis sigilosos em aparelhos que jogam o áudio direto para a nuvem."
+   },
+   {
+    "titulo": "Lusor: nova ferramenta faz robôs de IA usarem apps no celular",
+    "explicacao": "Lançado hoje, o Lusor permite que agentes autônomos de IA naveguem e realizem ações dentro de aplicativos comuns em celulares iPhone e Android.",
+    "categoria": "Ferramenta prática",
+    "empresa": "Lusor",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://www.producthunt.com/products/lusor",
+    "dica": "Pode permitir criar rotinas onde a IA abre o app do banco ou de mensagens e confere comprovantes para você."
+   },
+   {
+    "titulo": "iClare Mail traz leitor de e-mail com agente de IA sob seu controle",
+    "explicacao": "É um cliente de e-mail de código aberto focado em privacidade, que usa inteligência artificial para resumir mensagens e organizar sua caixa de entrada sem bisbilhotar seus dados.",
+    "categoria": "Ferramenta prática",
+    "empresa": "iClare",
+    "pais": "EUA",
+    "importancia": 3,
+    "link": "https://www.producthunt.com/products/iclare-mail",
+    "dica": "Boa opção para triar aquela enxurrada diária de comunicados da Receita Federal e notas fiscais de fornecedores."
+   },
+   {
+    "titulo": "Termos de uso do Grok causam polêmica sobre direitos autorais",
+    "explicacao": "Usuários notaram que os termos do Grok (a IA de Elon Musk) exigem direitos irrevogáveis para usar e redistribuir qualquer conteúdo ou trabalho que você enviar para a plataforma.",
+    "categoria": "Mercado e negócios",
+    "empresa": "xAI",
+    "pais": "EUA",
+    "importancia": 4,
+    "link": "https://spacexsi.com/legal/terms-of-service",
+    "dica": "Evite colar contratos, estratégias de negócios ou códigos proprietários ao bater papo com o Grok."
+   },
+   {
+    "titulo": "Memo: memória compartilhada para todos os seus agentes de IA",
+    "explicacao": "O Memo é um serviço prático que guarda o contexto de tudo o que você ensina para a IA e compartilha essa mesma 'lembrança' entre diferentes robôs que você usa no trabalho.",
+    "categoria": "Ferramenta prática",
+    "empresa": "Memo",
+    "pais": "EUA",
+    "importancia": 3,
+    "link": "https://www.producthunt.com/products/memo-20",
+    "dica": "Evita ter que explicar as regras do Simples Nacional ou a estrutura da sua empresa toda vez que testar um agente novo."
+   },
+   {
+    "titulo": "Youtuber PewDiePie treina e distribui seu próprio modelo aberto de IA",
+    "explicacao": "O criador PewDiePie pegou a base do modelo chinês Qwen 3.5 de 9 bilhões de parâmetros, ajustou por conta própria e disponibilizou a versão 'Ajax-9B' gratuitamente na internet.",
+    "categoria": "Lançamento grande",
+    "empresa": "PewDiePie",
+    "pais": "Suécia",
+    "importancia": 3,
+    "link": "https://data.pewdiepie.com/"
+   },
+   {
+    "titulo": "Guia prático ensina como colocar na internet apps criados com IA",
+    "explicacao": "Uma matéria didática detalha os passos reais para tirar um projeto feito no ChatGPT ou Claude do rascunho e publicá-lo como um site funcional ou aplicativo nas lojas virtuais.",
+    "categoria": "Programação",
+    "empresa": "Canaltech",
+    "pais": "Brasil",
+    "importancia": 4,
+    "link": "https://canaltech.com.br/apps/fiz-um-app-com-ia-como-coloca-lo-no-ar/",
+    "dica": "Excelente passo a passo para quando você terminar de gerar a lógica de um app fiscal e quiser colocá-lo para seus clientes usarem."
+   }
+  ]
+ },
+ {
   "dia": "2027-01-01",
   "frase": "Hoje o dia lembra que o mundo aberto não para de crescer, mas reforça que todo cuidado com os dados dos nossos clientes ainda é pouco!",
   "destaques": [

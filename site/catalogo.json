@@ -1,5 +1,137 @@
 [
  {
+  "nome": "SkyCUA",
+  "link": "https://pandaily.com/alibaba-accio-skycua-dual-speed-real-time-computer-use-agent",
+  "o_que_faz": "Agente autônomo que controla computador e navegador em alta velocidade para cumprir tarefas pelo usuário.",
+  "categoria": "Programação",
+  "preco": "Código aberto",
+  "empresa": "Alibaba",
+  "pais": "China",
+  "adicionado_em": "2027-01-02",
+  "visto_em": "2027-01-02",
+  "mencoes": 1
+ },
+ {
+  "nome": "Uni-Merge-Qwen3.5-0.8B",
+  "link": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-32in1",
+  "o_que_faz": "Modelo leve de IA capaz de ler imagens e textos ao mesmo tempo com baixo consumo de memória.",
+  "categoria": "Texto e assistentes",
+  "preco": "Código aberto",
+  "empresa": "inclusionAI",
+  "pais": "China",
+  "adicionado_em": "2027-01-02",
+  "visto_em": "2027-01-02",
+  "mencoes": 1
+ },
+ {
+  "nome": "Memo",
+  "link": "https://www.producthunt.com/products/memo-20",
+  "o_que_faz": "Armazena uma base de memória centralizada para conectar e manter o contexto em vários agentes de IA.",
+  "categoria": "Produtividade",
+  "preco": "Não informado",
+  "empresa": "Memo",
+  "pais": "EUA",
+  "adicionado_em": "2027-01-02",
+  "visto_em": "2027-01-02",
+  "mencoes": 1
+ },
+ {
+  "nome": "iClare Mail",
+  "link": "https://www.producthunt.com/products/iclare-mail",
+  "o_que_faz": "Programa de e-mail de código aberto com agente de IA integrado e foco na privacidade.",
+  "categoria": "Produtividade",
+  "preco": "Código aberto",
+  "empresa": "iClare",
+  "pais": "EUA",
+  "adicionado_em": "2027-01-02",
+  "visto_em": "2027-01-02",
+  "mencoes": 1
+ },
+ {
+  "nome": "TypeKite",
+  "link": "https://www.producthunt.com/products/typekite",
+  "o_que_faz": "Teclado inteligente com IA que sugere melhorias de texto mas sempre pede sua aprovação antes de alterar.",
+  "categoria": "Produtividade",
+  "preco": "Gratuito com limites",
+  "empresa": "TypeKite",
+  "pais": "EUA",
+  "adicionado_em": "2027-01-02",
+  "visto_em": "2027-01-02",
+  "mencoes": 1
+ },
+ {
+  "nome": "Timbrel",
+  "link": "https://www.producthunt.com/products/timbrel",
+  "o_que_faz": "Separa faixas de áudio e instrumentos de qualquer música para estudo ou edição.",
+  "categoria": "Áudio e voz",
+  "preco": "Gratuito com limites",
+  "empresa": "Timbrel",
+  "pais": "EUA",
+  "adicionado_em": "2027-01-02",
+  "visto_em": "2027-01-02",
+  "mencoes": 1
+ },
+ {
+  "nome": "Fluid",
+  "link": "https://www.producthunt.com/products/fluid-8",
+  "o_que_faz": "Servidores com placas de vídeo na nuvem para rodar agentes de IA com opção de pausar e duplicar máquinas.",
+  "categoria": "Programação",
+  "preco": "Pago",
+  "empresa": "Fluid",
+  "pais": "EUA",
+  "adicionado_em": "2027-01-02",
+  "visto_em": "2027-01-02",
+  "mencoes": 1
+ },
+ {
+  "nome": "gnm-face-expression-editor",
+  "link": "https://huggingface.co/spaces/linoyts/gnm-face-expression-editor",
+  "o_que_faz": "Aplicativo no navegador para alterar e testar expressões faciais em fotografias com inteligência artificial.",
+  "categoria": "Imagem",
+  "preco": "Grátis",
+  "empresa": "linoyts",
+  "pais": "Não informado",
+  "adicionado_em": "2027-01-02",
+  "visto_em": "2027-01-02",
+  "mencoes": 1
+ },
+ {
+  "nome": "Ajax-9B",
+  "link": "https://data.pewdiepie.com/",
+  "o_que_faz": "Modelo aberto de linguagem e visão computacional treinado a partir da base do Qwen 3.5.",
+  "categoria": "Texto e assistentes",
+  "preco": "Código aberto",
+  "empresa": "PewDiePie",
+  "pais": "Suécia",
+  "adicionado_em": "2027-01-02",
+  "visto_em": "2027-01-02",
+  "mencoes": 1
+ },
+ {
+  "nome": "SAM 3D Body",
+  "link": "https://huggingface.co/facebook/sam-3d-body-dinov3",
+  "o_que_faz": "Modelo de visão computacional da Meta para identificar e mapear corpos humanos em 3D em imagens.",
+  "categoria": "Imagem",
+  "preco": "Código aberto",
+  "empresa": "Meta",
+  "pais": "EUA",
+  "adicionado_em": "2027-01-02",
+  "visto_em": "2027-01-02",
+  "mencoes": 1
+ },
+ {
+  "nome": "OoOpsie",
+  "link": "https://ooopsie.dev/",
+  "o_que_faz": "Simulador interativo visual para aprender e explorar o funcionamento interno dos processadores de computador.",
+  "categoria": "Programação",
+  "preco": "Grátis",
+  "empresa": "OoOpsie",
+  "pais": "EUA",
+  "adicionado_em": "2027-01-02",
+  "visto_em": "2027-01-02",
+  "mencoes": 1
+ },
+ {
   "nome": "River-1-Base",
   "link": "https://river.ai/river-1-base",
   "o_que_faz": "Modelo fundacional de linguagem aberto de escala massiva com 2,66 trilhões de parâmetros para geração de texto e raciocínio.",
@@ -276,6 +408,18 @@
   "mencoes": 1
  },
  {
+  "nome": "Muse",
+  "link": "https://canaltech.com.br/inteligencia-artificial/motivos-para-usar-muse/",
+  "o_que_faz": "Assistente virtual multitarefa para organizar rotina, redigir mensagens e criar pequenos aplicativos úteis.",
+  "categoria": "Texto e assistentes",
+  "preco": "Não informado",
+  "empresa": "Meta",
+  "pais": "EUA",
+  "adicionado_em": "2026-12-31",
+  "visto_em": "2027-01-02",
+  "mencoes": 2
+ },
+ {
   "nome": "TRAE Agent Team",
   "link": "https://pandaily.com/bytedance-trae-agent-team-local-execution-multi-device-connections",
   "o_que_faz": "Assistente inteligente que roda no computador, lê arquivos locais e ajuda a programar e gerenciar códigos entre várias máquinas.",
@@ -391,18 +535,6 @@
   "preco": "Código aberto",
   "empresa": "Huawei",
   "pais": "China",
-  "adicionado_em": "2026-12-31",
-  "visto_em": "2026-12-31",
-  "mencoes": 1
- },
- {
-  "nome": "Muse",
-  "link": "https://canaltech.com.br/inteligencia-artificial/motivos-para-usar-muse/",
-  "o_que_faz": "Assistente virtual multitarefa para organizar rotina, redigir mensagens e criar pequenos aplicativos úteis.",
-  "categoria": "Texto e assistentes",
-  "preco": "Não informado",
-  "empresa": "Meta",
-  "pais": "EUA",
   "adicionado_em": "2026-12-31",
   "visto_em": "2026-12-31",
   "mencoes": 1
@@ -548,8 +680,8 @@
   "empresa": "inclusionAI",
   "pais": "China",
   "adicionado_em": "2026-12-29",
-  "visto_em": "2026-12-31",
-  "mencoes": 2
+  "visto_em": "2027-01-02",
+  "mencoes": 3
  },
  {
   "nome": "NVIDIA Open Computer Agent (NOCA)",
@@ -804,6 +936,30 @@
   "mencoes": 3
  },
  {
+  "nome": "DeepSeek Harness",
+  "link": "https://pandaily.com/deepseek-harness-v0-4-0-rc-1-session-search-auxiliary-models",
+  "o_que_faz": "Ferramenta de desenvolvimento para gerenciar tarefas e buscas completas em sessões do modelo DeepSeek.",
+  "categoria": "Programação",
+  "preco": "Código aberto",
+  "empresa": "DeepSeek",
+  "pais": "China",
+  "adicionado_em": "2026-12-27",
+  "visto_em": "2027-01-02",
+  "mencoes": 2
+ },
+ {
+  "nome": "Lusor",
+  "link": "https://github.com/lusor-ai/lusor",
+  "o_que_faz": "Permite testar e rodar robôs de IA em celulares reais hospedados na nuvem.",
+  "categoria": "Programação",
+  "preco": "Código aberto",
+  "empresa": "Lusor AI",
+  "pais": "EUA",
+  "adicionado_em": "2026-12-27",
+  "visto_em": "2027-01-02",
+  "mencoes": 2
+ },
+ {
   "nome": "EngineAI AWKN",
   "link": "https://pandaily.com/engineai-awkn-humanoid-autonomous-escalator-spatial-memory",
   "o_que_faz": "Sistema de inteligência para robôs humanos que permite andar e subir escadas rolantes de forma autônoma.",
@@ -834,18 +990,6 @@
   "categoria": "Programação",
   "preco": "Código aberto",
   "empresa": "openJiuwen",
-  "pais": "China",
-  "adicionado_em": "2026-12-27",
-  "visto_em": "2026-12-27",
-  "mencoes": 1
- },
- {
-  "nome": "DeepSeek Harness",
-  "link": "https://pandaily.com/deepseek-harness-v0-4-0-rc-1-session-search-auxiliary-models",
-  "o_que_faz": "Ferramenta de desenvolvimento para gerenciar tarefas e buscas completas em sessões do modelo DeepSeek.",
-  "categoria": "Programação",
-  "preco": "Código aberto",
-  "empresa": "DeepSeek",
   "pais": "China",
   "adicionado_em": "2026-12-27",
   "visto_em": "2026-12-27",
@@ -942,18 +1086,6 @@
   "categoria": "Áudio e voz",
   "preco": "Código aberto",
   "empresa": "OpenAI",
-  "pais": "EUA",
-  "adicionado_em": "2026-12-27",
-  "visto_em": "2026-12-27",
-  "mencoes": 1
- },
- {
-  "nome": "Lusor",
-  "link": "https://github.com/lusor-ai/lusor",
-  "o_que_faz": "Permite testar e rodar robôs de IA em celulares reais hospedados na nuvem.",
-  "categoria": "Programação",
-  "preco": "Código aberto",
-  "empresa": "Lusor AI",
   "pais": "EUA",
   "adicionado_em": "2026-12-27",
   "visto_em": "2026-12-27",
@@ -2292,6 +2424,18 @@
   "mencoes": 3
  },
  {
+  "nome": "Tencent WorkBuddy",
+  "link": "https://pandaily.com/tencent-workbuddy-integrates-alibaba-qwen4-max-model",
+  "o_que_faz": "Assistente corporativo para escritório que analisa documentos longos e imagens complexas.",
+  "categoria": "Produtividade",
+  "preco": "Pago",
+  "empresa": "Tencent",
+  "pais": "China",
+  "adicionado_em": "2026-12-19",
+  "visto_em": "2027-01-02",
+  "mencoes": 2
+ },
+ {
   "nome": "GPT-Live-1.2",
   "link": "https://openai.com/index/introducing-gpt-live-1-2",
   "o_que_faz": "Permite que o ChatGPT converse por voz e analise imagens de vídeo em tempo real simultaneamente.",
@@ -2371,18 +2515,6 @@
   "preco": "Não informado",
   "empresa": "Meta",
   "pais": "EUA",
-  "adicionado_em": "2026-12-19",
-  "visto_em": "2026-12-19",
-  "mencoes": 1
- },
- {
-  "nome": "Tencent WorkBuddy",
-  "link": "https://pandaily.com/tencent-workbuddy-integrates-alibaba-qwen4-max-model",
-  "o_que_faz": "Assistente corporativo para escritório que analisa documentos longos e imagens complexas.",
-  "categoria": "Produtividade",
-  "preco": "Pago",
-  "empresa": "Tencent",
-  "pais": "China",
   "adicionado_em": "2026-12-19",
   "visto_em": "2026-12-19",
   "mencoes": 1
